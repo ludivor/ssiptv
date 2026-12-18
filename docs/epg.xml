@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="dobleM 18/12/2026 16:47" generator-info-url="t.me/EPG_dobleM">
+<tv generator-info-name="dobleM 18/12/2026 20:48" generator-info-url="t.me/EPG_dobleM">
   <channel id="Real Madrid TV">
 		<display-name>Real Madrid TV</display-name>
 		<display-name>Real Madrid TV.TV</display-name>
@@ -44,16 +44,49 @@
 		<display-name>M+ Vamos 1080</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Vamos.png"/>
 	</channel>
-  <channel id="M+ Baloncesto">
-		<display-name>M+ Baloncesto</display-name>
-		<display-name>M+ Baloncesto.TV</display-name>
-		<display-name>M+ Baloncesto SD</display-name>
-		<display-name>M+ Baloncesto HD</display-name>
-		<display-name>M+ Baloncesto FHD</display-name>
-		<display-name>M+ Baloncesto UHD</display-name>
-		<display-name>M+ Baloncesto 720</display-name>
-		<display-name>M+ Baloncesto 1080</display-name>
-		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto.png"/>
+  <channel id="M+ LaLiga HD">
+		<display-name>M+ LaLiga</display-name>
+		<display-name>M+ LaLiga.TV</display-name>
+		<display-name>M+ LaLiga SD</display-name>
+		<display-name>M+ LaLiga HD</display-name>
+		<display-name>M+ LaLiga FHD</display-name>
+		<display-name>M+ LaLiga UHD</display-name>
+		<display-name>M+ LaLiga 720</display-name>
+		<display-name>M+ LaLiga 1080</display-name>
+		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png"/>
+	</channel>
+  <channel id="DAZN LaLiga HD">
+		<display-name>DAZN LaLiga</display-name>
+		<display-name>DAZN LaLiga.TV</display-name>
+		<display-name>DAZN LaLiga SD</display-name>
+		<display-name>DAZN LaLiga HD</display-name>
+		<display-name>DAZN LaLiga FHD</display-name>
+		<display-name>DAZN LaLiga UHD</display-name>
+		<display-name>DAZN LaLiga 720</display-name>
+		<display-name>DAZN LaLiga 1080</display-name>
+		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png"/>
+	</channel>
+  <channel id="M+ LaLiga 2 HD">
+		<display-name>M+ LaLiga 2</display-name>
+		<display-name>M+ LaLiga 2.TV</display-name>
+		<display-name>M+ LaLiga 2 SD</display-name>
+		<display-name>M+ LaLiga 2 HD</display-name>
+		<display-name>M+ LaLiga 2 FHD</display-name>
+		<display-name>M+ LaLiga 2 UHD</display-name>
+		<display-name>M+ LaLiga 2 720</display-name>
+		<display-name>M+ LaLiga 2 1080</display-name>
+		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%202.png"/>
+	</channel>
+  <channel id="DAZN LaLiga 2 HD">
+		<display-name>DAZN LaLiga 2</display-name>
+		<display-name>DAZN LaLiga 2.TV</display-name>
+		<display-name>DAZN LaLiga 2 SD</display-name>
+		<display-name>DAZN LaLiga 2 HD</display-name>
+		<display-name>DAZN LaLiga 2 FHD</display-name>
+		<display-name>DAZN LaLiga 2 UHD</display-name>
+		<display-name>DAZN LaLiga 2 720</display-name>
+		<display-name>DAZN LaLiga 2 1080</display-name>
+		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga%202.png"/>
 	</channel>
   <channel id="M+ Baloncesto 2">
 		<display-name>M+ Baloncesto 2</display-name>
@@ -165,6 +198,17 @@
 		<display-name>Teledeporte 1080</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png"/>
 	</channel>
+  <channel id="M+ LaLiga 3 HD">
+		<display-name>M+ LaLiga 3</display-name>
+		<display-name>M+ LaLiga 3.TV</display-name>
+		<display-name>M+ LaLiga 3 SD</display-name>
+		<display-name>M+ LaLiga 3 HD</display-name>
+		<display-name>M+ LaLiga 3 FHD</display-name>
+		<display-name>M+ LaLiga 3 UHD</display-name>
+		<display-name>M+ LaLiga 3 720</display-name>
+		<display-name>M+ LaLiga 3 1080</display-name>
+		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%203.png"/>
+	</channel>
   <channel id="M+ Vamos 2">
 		<display-name>M+ Vamos 2</display-name>
 		<display-name>M+ Vamos 2.TV</display-name>
@@ -220,43 +264,15 @@
 		<display-name>DE | Rally TV 1080</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Rally%20TV.png"/>
 	</channel>
-  <programme start="20261218193000 +0100" stop="20261218213000 +0100" channel="Real Madrid TV">
-    <title>Real Madrid Conecta</title>
-    <desc>Deportes,Programa deportes | 2025 | TP | *6.2/10
-· Programa que repasa la actualidad y la última hora blanca a través de entrevistas y debates con leyendas del fútbol y el baloncesto del equipo madridista.
-· País: España</desc>
-	</programme>
-  <programme start="20261218213000 +0100" stop="20261218230500 +0100" channel="Real Madrid TV">
-    <title>Thompson 1880</title>
-    <desc>Cine,Oeste | 1967 | +7 | *6.0/10
-· Un joven, sometido por un cacique y su banda en un pueblo del Oeste, está decidido a acabar con ellos con una rudimentaria arma.
-· País: España e Italia
-· Dirección: Guido Zurli.
-· Reparto: Franco Ukmar, Franco Pasquetto, Fred Coplan, Gippo Leone, Mike Monty, Mario Filippo.
-· Guion: Jaime Jesús Balcázar, Lorenzo Gicca Palli.
-· Música: Marcello Gigante.
-· Productora: Franco Mannocchi, Balcázar Producciones Cinematográficas, Lucy Film, Plaza Film.</desc>
-	</programme>
-  <programme start="20261218230500 +0100" stop="20261219005000 +0100" channel="Real Madrid TV">
-    <title>Réquiem para el gringo</title>
-    <desc>Cine,Oeste | 1968 | +18 | *6.0/10
-· Un viejo cazador de recompensas, sin ayuda de sus amigos, deberá aprovechar un eclipse de sol para deshacerse del sanguinario grupo de Carranza.
-· País: España e Italia
-· Dirección: Eugenio Martín, José Luis Merino.
-· Reparto: Lang Jeffries, Fernando Sancho, Femi Benussi, Carlo Gaddi, Rubén Rojo, Aldo Sambrell, Carlo Simoni, Ángel Álvarez, Giuliana Garavaglia, Marisa Paredes.
-· Guion: Arrigo Colombo, Enrico Colombo, Giuliana Garavaglia, María del Carmen Martínez Román.
-· Música: Angelo Francesco Lavagnino.
-· Productora: Hispamer Films P.C, Sergio Newman, Prodimex Film.</desc>
-	</programme>
   <programme start="20261219005000 +0100" stop="20261219031500 +0100" channel="Real Madrid TV">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <desc>Deportes,Baloncesto | 2026 | TP | *7.4/10
+    <desc>Deportes,Baloncesto | 2026 | TP | *7.6/10
 · El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
 	</programme>
   <programme start="20261219031500 +0100" stop="20261219051000 +0100" channel="Real Madrid TV">
     <title>Copa del Rey Mapfre T26/27 · Dieciseisavos: Real Ávila - Real Madrid</title>
-    <desc>Deportes,Fútbol | 2026 | TP | *7.8/10
+    <desc>Deportes,Fútbol | 2026 | TP
 · La Copa del Rey es el torneo con más historia del fútbol español.
 · País: España</desc>
 	</programme>
@@ -322,38 +338,10 @@
     <desc>Deportes,Programa deportes | 2019 | *6.0/10
 · Real Madrid TV -.</desc>
 	</programme>
-  <programme start="20261218190000 +0100" stop="20261218202500 +0100" channel="Esport 3">
-    <title>Tot Costa</title>
-    <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
-· Jordi Costa i Sònia Gelmà analitzen diàriament de manera rigorosa, però també amb un to desenfadat, tota l'actualitat esportiva.
-· País: España
-· Presenta: Jordi Costa, Sònia Gelmà.</desc>
-	</programme>
-  <programme start="20261218202500 +0100" stop="20261218222700 +0100" channel="Esport 3">
-    <title>Copa de la Reina T26/27 · Octavos de final: Badalona Women - Sevilla</title>
-    <desc>Deportes,Fútbol | 2026
-· Eliminatòria dels vuitens de final, a un sol partit. En l'últim precedent, disputat a Sevilla i en partit de la Lliga 26-27, van empatar (3-3).
-· País: España</desc>
-	</programme>
-  <programme start="20261218222700 +0100" stop="20261218230000 +0100" channel="Esport 3">
-    <title>Esport Club</title>
-    <desc>Deportes,Programa deportes | 2009 | TP | *6.0/10
-· Magazín que fa un repàs de l'actualitat esportiva del dia.
-· País: España
-· Presenta: Jordi Sanuy, Victor Patsi.</desc>
-	</programme>
-  <programme start="20261218230000 +0100" stop="20261219003000 +0100" channel="Esport 3">
-    <title>Onze</title>
-    <desc>Deportes,Programa deportes | 2026 | TP | *6.2/10
-· Programa d'esports, que repassa l'actualitat del futbol i la lliga.
-· País: España
-· Presenta: Laia Tudel, Francesc Garriga.</desc>
-	</programme>
-  <programme start="20261219003000 +0100" stop="20261219005100 +0100" channel="Esport 3">
-    <title>3CatInfo Esports</title>
-    <desc>Información,Informativo | 2025 | TP | *6.2/10
-· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.
-· País: España</desc>
+  <programme start="20261221000000 +0100" stop="20261221040000 +0100" channel="Real Madrid TV">
+    <title>Real Madrid TV</title>
+    <desc>Deportes,Programa deportes | 2019 | *6.0/10
+· Real Madrid TV -.</desc>
 	</programme>
   <programme start="20261219005100 +0100" stop="20261219022200 +0100" channel="Esport 3">
     <title>Onze</title>
@@ -694,20 +682,45 @@
 · La Copa de la Reina es la competición del KO del fútbol femenino.
 · País: España</desc>
 	</programme>
-  <programme start="20261218190000 +0100" stop="20261218211500 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 17: Atlético de Madrid B - Algeciras T26/27 · Primera Federación</title>
-    <desc>Deportes,Fútbol | 2026 | TP
-· La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
+  <programme start="20261220215500 +0100" stop="20261220220000 +0100" channel="Esport 3">
+    <title>Zona Zàping</title>
+    <desc>Deportes,Programa deportes | 2025 | +7 | *6.2/10
+· Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.
+· País: España
+· Dirección: Dani Barcón.
+· Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.</desc>
+	</programme>
+  <programme start="20261220220000 +0100" stop="20261220225500 +0100" channel="Esport 3">
+    <title>Billar a 3 bandes: Dani Sánchez - Min - jun Han / PBA Tour</title>
+    <desc>Deportes,Programa deportes | 2026
+· Billar a 3 bandes.</desc>
+	</programme>
+  <programme start="20261220225500 +0100" stop="20261221003000 +0100" channel="Esport 3">
+    <title>Gol a gol</title>
+    <desc>Deportes,Programa deportes | TP | *6.0/10
+· "Gol a gol" us ofereix els resums dels partits de futbol de Primera i Segona Divisió.
+· País: España
+· Presenta: Xavier Valls, Jordi Grau.
+· Dirección: Xavier Torres.
+· Productora: TVC Televisió de Catalunya.</desc>
+	</programme>
+  <programme start="20261221003000 +0100" stop="20261221005000 +0100" channel="Esport 3">
+    <title>3CatInfo Esports</title>
+    <desc>Información,Informativo | 2025 | TP | *6.2/10
+· Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.
 · País: España</desc>
 	</programme>
-  <programme start="20261218211500 +0100" stop="20261218232000 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 17: Ibiza - Murcia T26/27 · Primera Federación</title>
-    <desc>Deportes,Fútbol | 2026 | TP
-· La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
-· País: España</desc>
+  <programme start="20261221005000 +0100" stop="20261221022500 +0100" channel="Esport 3">
+    <title>Gol a gol</title>
+    <desc>Deportes,Programa deportes | TP | *6.0/10
+· "Gol a gol" us ofereix els resums dels partits de futbol de Primera i Segona Divisió.
+· País: España
+· Presenta: Xavier Valls, Jordi Grau.
+· Dirección: Xavier Torres.
+· Productora: TVC Televisió de Catalunya.</desc>
 	</programme>
   <programme start="20261218232000 +0100" stop="20261219011500 +0100" channel="Primera Federación">
-    <title>Jornada 17: Atlético de Madrid B - Algeciras T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 17: Atlético de Madrid B - Algeciras</title>
     <desc>Deportes,Fútbol | 2026 | TP
 · La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -721,7 +734,7 @@
     <desc>· Programa por determinar...</desc>
 	</programme>
   <programme start="20261219080000 +0100" stop="20261219102000 +0100" channel="Primera Federación">
-    <title>Jornada 17: Atlético de Madrid B - Algeciras T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 17: Atlético de Madrid B - Algeciras</title>
     <desc>Deportes,Fútbol | 2026 | TP
 · La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -808,31 +821,17 @@
 · La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
 	</programme>
-  <programme start="20261218193000 +0100" stop="20261218204000 +0100" channel="M+ Vamos HD">
-    <title>¡Qué suerte hemos tenido!</title>
-    <desc>Deportes,Programa deportes | 2024 | TP | *6.4/10
-· Un reportaje especial que, de la mano de las personas que más cerca han estado de Rafa Nadal, echa la vista atrás para recordar la carrera inolvidable de un deportista irrepetible. Los mejores golpes y las victorias épicas del mejor deportista español.
+  <programme start="20261220203000 +0100" stop="20261220223500 +0100" channel="Primera Federación">
+    <title>DIRECTO Jornada 17: Villarreal B - Sant Andreu T26/27 · Primera Federación</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
 	</programme>
-  <programme start="20261218204000 +0100" stop="20261218224500 +0100" channel="M+ Vamos HD">
-    <title>DIRECTO Jornada 16: Lecce - Inter T26/27 · Serie A Calcio</title>
-    <desc>Deportes,Fútbol | 2026 | *10.0/10
-· El fútbol italiano cuenta con uno de los campeonatos más prestigiosos de todo el planeta, la Serie A. La liga cuenta con gigantes del fútbol mundial y cultiva alguna de las rivalidades más encarnizadas de este deporte. El Inter defiende 'Scudetto'.
-· País: Italia</desc>
-	</programme>
-  <programme start="20261218224500 +0100" stop="20261218231500 +0100" channel="M+ Vamos HD">
-    <title>T26/27 E13 · Eurofighters</title>
-    <desc>Deportes,Programa deportes | 2026 | TP | *6.0/10
-· Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
-· País: España
-· Presenta: Sara Giménez.</desc>
-	</programme>
-  <programme start="20261218231500 +0100" stop="20261219001500 +0100" channel="M+ Vamos HD">
-    <title>Informe Plus. Toni Bou, 40 de 40</title>
-    <desc>Deportes,Programa deportes | 2026 | TP | *8.2/10
-· Este Informe Plus muestra desde dentro la conquista de su Mundial número 40, un hito con el que Toni Bou ha vuelto a hacer historia y se consagra como uno de los deportistas más laureados de todos los tiempos.
-· País: España
-· Productora: Movistar+.</desc>
+  <programme start="20261220223500 +0100" stop="20261221011500 +0100" channel="Primera Federación">
+    <title>Jornada 17: Racing Ferrol - Zamora T26/27 · Primera Federación</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
+· País: España</desc>
 	</programme>
   <programme start="20261219001500 +0100" stop="20261219021000 +0100" channel="M+ Vamos HD">
     <title>Jornada 18: FC Barcelona - Virtus T26/27 · Euroliga de baloncesto</title>
@@ -848,7 +847,7 @@
 	</programme>
   <programme start="20261219035100 +0100" stop="20261219060600 +0100" channel="M+ Vamos HD">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <desc>Deportes,Baloncesto | 2026 | TP | *7.4/10
+    <desc>Deportes,Baloncesto | 2026 | TP | *7.6/10
 · El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
 	</programme>
@@ -859,7 +858,7 @@
 · País: Argentina</desc>
 	</programme>
   <programme start="20261219084500 +0100" stop="20261219103500 +0100" channel="M+ Vamos HD">
-    <title>Jornada 18: Baskonia - París T26/27 · Euroliga de baloncesto</title>
+    <title>Euroliga de baloncesto T26/27 · Jornada 18: Baskonia - París</title>
     <desc>Deportes,Baloncesto | 2026 | TP
 · Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
@@ -956,7 +955,7 @@
 	</programme>
   <programme start="20261220031500 +0100" stop="20261220050500 +0100" channel="M+ Vamos HD">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <desc>Deportes,Baloncesto | 2026 | TP | *7.4/10
+    <desc>Deportes,Baloncesto | 2026 | TP | *7.6/10
 · El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
 	</programme>
@@ -1021,109 +1020,720 @@
 · El pádel se ha consolidado como uno de los deportes de mayor crecimiento a nivel global. En el centro de este fenómeno se encuentra Fernando Belasteguín, el indiscutible “rey del pádel”, quien dominó el deporte como número 1 del mundo durante 16 años.
 · País: España</desc>
 	</programme>
-  <programme start="20261218193000 +0100" stop="20261218202500 +0100" channel="M+ Baloncesto">
-    <title>DIRECTO T26/27 E13 · Eurofighters Live</title>
-    <desc>Deportes,Programa deportes | 2026 | TP
-· Eurofighters Live llega a Movistar Plus para acompañarte durante el tramo final de cada jornada. Todos los viernes, lo más destacado de cada semana y las imágenes más espectaculares del mejor baloncesto masculino y femenino de Europa.
-· País: España
-· Presenta: Sara Giménez.</desc>
-	</programme>
-  <programme start="20261218202500 +0100" stop="20261218204500 +0100" channel="M+ Baloncesto">
-    <title>DIRECTO Jornada 18: FC Barcelona - Virtus T26/27 · Previa Euroliga de baloncesto</title>
-    <desc>Deportes,Programa deportes | 2026 | TP
-· Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
-	</programme>
-  <programme start="20261218204500 +0100" stop="20261218224500 +0100" channel="M+ Baloncesto">
-    <title>Jornada 18: FC Barcelona - Virtus T26/27 · Euroliga de baloncesto</title>
-    <desc>Deportes,Baloncesto | 2026 | TP | *6.4/10
-· Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+  <programme start="20261220203500 +0100" stop="20261220214500 +0100" channel="M+ Vamos HD">
+    <title>¡Qué suerte hemos tenido!</title>
+    <desc>Deportes,Programa deportes | 2024 | TP | *6.4/10
+· Un reportaje especial que, de la mano de las personas que más cerca han estado de Rafa Nadal, echa la vista atrás para recordar la carrera inolvidable de un deportista irrepetible. Los mejores golpes y las victorias épicas del mejor deportista español.
 · País: España</desc>
 	</programme>
-  <programme start="20261218224500 +0100" stop="20261218231500 +0100" channel="M+ Baloncesto">
-    <title>T26/27 E13 · Eurofighters</title>
+  <programme start="20261220214500 +0100" stop="20261220233000 +0100" channel="M+ Vamos HD">
+    <title>Montezemolo: corazón rojo</title>
+    <desc>Documentales,Biografía | 2026 | TP | *6.4/10
+· Luca Cordero di Montezemolo fue el hombre que Enzo Ferrari eligió como director de la Scudería en 1974 y que rescató a Ferrari hasta en dos ocasiones. Esta es su historia jamás contada.
+· País: Reino Unido
+· Dirección: Manish Pandey, Christopher M. Armstrong.
+· Productora: Religion of Sports.</desc>
+	</programme>
+  <programme start="20261220233000 +0100" stop="20261221010500 +0100" channel="M+ Vamos HD">
+    <title>Derecho a boxear</title>
+    <desc>Documentales,Deportes | 2021 | +12 | *6.0/10
+· Dos boxeadoras desafiaron el sexismo y el racismo para luchar por su lugar en el ring.
+· País: Reino Unido
+· Dirección: Georgina Cammalleri.
+· Productora: RAW.</desc>
+	</programme>
+  <programme start="20261218225700 +0100" stop="20261219005500 +0100" channel="M+ LaLiga HD">
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 18: RCD Mallorca - Burgos</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El RCD Mallorca suma cinco jornadas sin perder y viene de ganar en Balaídos al Celta Fortuna (0-1). El Burgos CF, quinto con 30 puntos, superó al Cádiz en un vibrante 4-3 que confirmó la fortaleza de El Plantío, donde ha sumado 23 de sus 30 puntos.
+· País: España</desc>
+	</programme>
+  <programme start="20261219005500 +0100" stop="20261219015400 +0100" channel="M+ LaLiga HD">
+    <title>Universo Valdano T10 · Lamine Yamal</title>
+    <desc>Deportes,Programa deportes | 2026 | TP | *7.6/10
+· Lamine Yamal es el primer invitado de la décima temporada de Universo Valdano. Tras conseguir el Mundial 2026 con la Selección Española, el extremo de Barça nos recibe para hablar sobre su meteórico ascenso, el Balón de Oro, la obsesión por la Champions.
+· País: España
+· Presenta: Jorge Valdano.
+· Productora: Mediapro.</desc>
+	</programme>
+  <programme start="20261219015400 +0100" stop="20261219022500 +0100" channel="M+ LaLiga HD">
+    <title>LALIGA Show T26/27 E17</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
+· País: España</desc>
+	</programme>
+  <programme start="20261219022500 +0100" stop="20261219041900 +0100" channel="M+ LaLiga HD">
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Elche CF - Sevilla FC</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261219041900 +0100" stop="20261219045000 +0100" channel="M+ LaLiga HD">
+    <title>LALIGA Show T26/27 E17</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
+· País: España</desc>
+	</programme>
+  <programme start="20261219045000 +0100" stop="20261219065200 +0100" channel="M+ LaLiga HD">
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Levante UD - Deportivo Alavés</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261219065200 +0100" stop="20261219080000 +0100" channel="M+ LaLiga HD">
+    <title>El fútbol según Raúl T1 · La Copa más blanca</title>
+    <desc>Deportes,Programa deportes | 2020 | TP | *6.8/10
+· El 4 de junio de 1980 vivimos un partido histórico en el fútbol español, porque nunca se había disputado y nunca más se disputará. Esa noche saltaban al césped del Santiago Bernabéu los jugadores del Real Madrid y los once de su filial.
+· País: España
+· Presenta: Raúl González.</desc>
+	</programme>
+  <programme start="20261219080000 +0100" stop="20261219082900 +0100" channel="M+ LaLiga HD">
+    <title>LALIGA Show T26/27 E17</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
+· País: España</desc>
+	</programme>
+  <programme start="20261219082900 +0100" stop="20261219102100 +0100" channel="M+ LaLiga HD">
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Elche CF - Sevilla FC</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261219102100 +0100" stop="20261219112000 +0100" channel="M+ LaLiga HD">
+    <title>Informe Plus+. Mourinho en el Barça</title>
+    <desc>Deportes,Programa deportes | 2022 | TP | *6.2/10
+· José Mourinho, en primera persona, se abre ante las cámaras de Informe+ para desentrañar una etapa que le perseguirá siempre; la de traductor y asistente en el Fútbol Club Barcelona junto a Bobby Robson y Louis van Gaal.
+· País: España</desc>
+	</programme>
+  <programme start="20261219112000 +0100" stop="20261219131000 +0100" channel="M+ LaLiga HD">
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Villarreal CF - Rayo Vallecano</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Semana cargada para los dos equipos después de jugar UCL los castellonenses y actualizar su calendario los madrileños. El Villarreal quiere sostener la racha en liga y. Beñat San José ha visto mejorar a los suyos.
+· País: España</desc>
+	</programme>
+  <programme start="20261219131000 +0100" stop="20261219134000 +0100" channel="M+ LaLiga HD">
+    <title>LALIGA Show T26/27 E17</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
+· País: España</desc>
+	</programme>
+  <programme start="20261219134000 +0100" stop="20261219154500 +0100" channel="M+ LaLiga HD">
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Levante UD - Deportivo Alavés</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261219154500 +0100" stop="20261219160900 +0100" channel="M+ LaLiga HD">
+    <title>DIRECTO Valencia CF - RCD Espanyol de Barcelona T26/27 · La Casa del Fútbol Previa</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Previa Liga Española. 1ª División.
+· País: España</desc>
+	</programme>
+  <programme start="20261219160900 +0100" stop="20261219181500 +0100" channel="M+ LaLiga HD">
+    <title>DIRECTO Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *10.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261219181500 +0100" stop="20261219185000 +0100" channel="M+ LaLiga HD">
+    <title>Valencia CF - RCD Espanyol de Barcelona T26/27 · La Casa del Fútbol Post</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Postpartido Liga.
+· País: España</desc>
+	</programme>
+  <programme start="20261219185000 +0100" stop="20261219194800 +0100" channel="M+ LaLiga HD">
+    <title>Universo Valdano T10 · Mikel Merino</title>
+    <desc>Deportes,Programa deportes | 2026 | TP | *6.4/10
+· Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
+· País: España
+· Presenta: Jorge Valdano.
+· Productora: Mediapro.</desc>
+	</programme>
+  <programme start="20261219194800 +0100" stop="20261219200000 +0100" channel="M+ LaLiga HD">
+    <title>42 Legados T1 · Nuestro Norte: Racing</title>
+    <desc>Deportes,Programa deportes | TP | *6.2/10
+· 42 Legados.</desc>
+	</programme>
+  <programme start="20261219200000 +0100" stop="20261219205400 +0100" channel="M+ LaLiga HD">
+    <title>DIRECTO FC Barcelona - Real Sociedad T26/27 · La Casa del Fútbol Previa</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Previa Liga Española. 1ª División.
+· País: España</desc>
+	</programme>
+  <programme start="20261219205400 +0100" stop="20261219230000 +0100" channel="M+ LaLiga HD">
+    <title>DIRECTO Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *10.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261219230000 +0100" stop="20261220001500 +0100" channel="M+ LaLiga HD">
+    <title>19/12/2026 T26/27 · DeportePlus</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
+· País: España</desc>
+	</programme>
+  <programme start="20261220001500 +0100" stop="20261220013000 +0100" channel="M+ LaLiga HD">
+    <title>El fútbol según Raúl T2 · Ese Cádiz, oé</title>
+    <desc>Deportes,Programa deportes | 2021 | TP | *6.8/10
+· Capta la esencia de la Tacita de Plata y de su gente tratando el fútbol (y lo que no es el fútbol) a través de bloques generacionales. Es un recorrido por sus hitos futbolísticos y sus gentes para descubrir por qué el Cádiz y Cádiz son tan especiales.
+· País: España
+· Presenta: Raúl González.</desc>
+	</programme>
+  <programme start="20261220013000 +0100" stop="20261220022000 +0100" channel="M+ LaLiga HD">
+    <title>Universo Valdano T4 · Benzema</title>
+    <desc>Deportes,Programa deportes | 2020 | TP | *6.2/10
+· Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
+· País: España
+· Presenta: Jorge Valdano.
+· Productora: Mediapro.</desc>
+	</programme>
+  <programme start="20261220022000 +0100" stop="20261220042000 +0100" channel="M+ LaLiga HD">
+    <title>Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *10.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261220042000 +0100" stop="20261220052500 +0100" channel="M+ LaLiga HD">
+    <title>Informe Plus+. Pepe Reina: La última parada</title>
+    <desc>Deportes,Programa deportes | 2025 | TP | *6.2/10
+· Pepe Reina es una leyenda inabarcable del fútbol español. Con más de mil partidos jugados y a los 42 años, Pepe ha decidido dejarlo. Y se marcha con el respeto y la admiración de aficionados y profesionales.
+· País: España</desc>
+	</programme>
+  <programme start="20261220052500 +0100" stop="20261220072500 +0100" channel="M+ LaLiga HD">
+    <title>Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *10.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261220072500 +0100" stop="20261220080000 +0100" channel="M+ LaLiga HD">
+    <title>Informe Robinson T6 · Capitán republicano</title>
+    <desc>Deportes,Programa deportes | 2018 | TP | *6.4/10
+· Las vivencias en la Guerra Civil de Pedro Escobal, quien fuera capitán del Real Madrid.
+· País: España
+· Presenta: Michael Robinson.</desc>
+	</programme>
+  <programme start="20261220080000 +0100" stop="20261220092000 +0100" channel="M+ LaLiga HD">
+    <title>19/12/2026 T26/27 · DeportePlus</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
+· País: España</desc>
+	</programme>
+  <programme start="20261220092000 +0100" stop="20261220111500 +0100" channel="M+ LaLiga HD">
+    <title>Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *10.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261220111500 +0100" stop="20261220121100 +0100" channel="M+ LaLiga HD">
+    <title>Universo Valdano T4 · Mikel Oyarzabal</title>
+    <desc>Deportes,Programa deportes | 2021 | TP | *6.2/10
+· Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
+· País: España
+· Presenta: Jorge Valdano.
+· Productora: Mediapro.</desc>
+	</programme>
+  <programme start="20261220121100 +0100" stop="20261220123200 +0100" channel="M+ LaLiga HD">
+    <title>Informe Robinson T1 · El hombre de la Séptima</title>
+    <desc>Deportes,Programa deportes | 2007 | TP | *6.2/10
+· El club que había mantenido una relación más fiel con la Copa de Europa llevaba 32 años sin ganarla. En 1998, se iba a romper la maldición. El encargado de marcar un gol histórico y hacerse un hueco en corazón de sus aficionados fue Pedja Mijatovic.
+· País: España
+· Presenta: Michael Robinson.</desc>
+	</programme>
+  <programme start="20261220123200 +0100" stop="20261220143000 +0100" channel="M+ LaLiga HD">
+    <title>Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *10.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261220143000 +0100" stop="20261220154500 +0100" channel="M+ LaLiga HD">
+    <title>19/12/2026 T26/27 · DeportePlus</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
+· País: España</desc>
+	</programme>
+  <programme start="20261220154500 +0100" stop="20261220160900 +0100" channel="M+ LaLiga HD">
+    <title>DIRECTO RC Celta - Atlético de Madrid T26/27 · La Casa del Fútbol Previa</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Previa Liga Española. 1ª División.
+· País: España</desc>
+	</programme>
+  <programme start="20261220160900 +0100" stop="20261220181500 +0100" channel="M+ LaLiga HD">
+    <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *6.2/10
+· Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
+· País: España</desc>
+	</programme>
+  <programme start="20261220181500 +0100" stop="20261220182400 +0100" channel="M+ LaLiga HD">
+    <title>DIRECTO Deportivo Alavés - Elche CF T26/27 · La Casa del Fútbol Previa</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Previa Liga Española. 1ª División.
+· País: España</desc>
+	</programme>
+  <programme start="20261220182400 +0100" stop="20261220203500 +0100" channel="M+ LaLiga HD">
+    <title>DIRECTO Jornada 17: Deportivo Alavés - Elche CF T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261220203500 +0100" stop="20261220213000 +0100" channel="M+ LaLiga HD">
+    <title>Universo Valdano T5 · Sergio Canales</title>
+    <desc>Deportes,Programa deportes | 2022 | TP | *6.2/10
+· El Betis está atravesando por una situación muy dulce, en los puestos de arriba de la clasificación de la liga y clasificado para la final de la Copa del Rey del próximo mes de abril. Uno de los responsables de ese gran momento es Sergio Canales.
+· País: España
+· Presenta: Jorge Valdano.
+· Productora: Mediapro.</desc>
+	</programme>
+  <programme start="20261220213000 +0100" stop="20261220230000 +0100" channel="M+ LaLiga HD">
+    <title>Informe Plus+. Vivir vale la pena</title>
+    <desc>Deportes,Programa deportes | 2022 | TP | *7.2/10
+· Juan Carlos Unzué, ex portero y ex entrenador de fútbol, fue diagnosticado de ELA en 2019. La supervivencia de un paciente de esclerosis lateral amiotrófica oscila entre 3 y 5 años de media.
+· País: España</desc>
+	</programme>
+  <programme start="20261220230000 +0100" stop="20261221002000 +0100" channel="M+ LaLiga HD">
+    <title>20/12/2026 T26/27 · DeportePlus con Juanma Castaño</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Un lugar donde cabe todo el deporte que se juega en el planeta. La emoción y la pasión al completo de la mano de Juanma Castaño.
+· País: España
+· Presenta: Juanma Castaño.</desc>
+	</programme>
+  <programme start="20261221002000 +0100" stop="20261221022000 +0100" channel="M+ LaLiga HD">
+    <title>Jornada 17: CA Osasuna - Villarreal CF T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *10.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261219004500 +0100" stop="20261219010000 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 18: Granada CF - Girona FC</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
+· País: España</desc>
+	</programme>
+  <programme start="20261219010000 +0100" stop="20261219050000 +0100" channel="DAZN LaLiga HD">
+    <title>DAZN LaLiga</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261219050000 +0100" stop="20261219090000 +0100" channel="DAZN LaLiga HD">
+    <title>DAZN LaLiga</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261219090000 +0100" stop="20261219120000 +0100" channel="DAZN LaLiga HD">
+    <title>DAZN LaLiga</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261219120000 +0100" stop="20261219134500 +0100" channel="DAZN LaLiga HD">
+    <title>El Post de DAZN T26/27 · Programa 13</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· La jornada de LALIGA no termina con el pitido final del último partido. El Post ofrece las mejores imágenes y análisis de los partidos de la jornada. Es el programa perfecto para enterarte de todo lo que ha sucedido en cada encuentro.
+· País: España</desc>
+	</programme>
+  <programme start="20261219134500 +0100" stop="20261219140000 +0100" channel="DAZN LaLiga HD">
+    <title>DIRECTO Sevilla - Racing T26/27 · DAZN Previa</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Toda la información previa a los partidos que va a emitir DAZN. Las noticias, las estadísticas, el análisis y los datos necesarios para disfrutar más de los encuentros.
+· País: España</desc>
+	</programme>
+  <programme start="20261219140000 +0100" stop="20261219160000 +0100" channel="DAZN LaLiga HD">
+    <title>DIRECTO Jornada 17: Sevilla - Racing T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *6.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261219160000 +0100" stop="20261219163000 +0100" channel="DAZN LaLiga HD">
+    <title>Sevilla - Racing T26/27 · DAZN Post</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Tras la disputa de los encuentros, es tiempo para el análisis. Este espacio desmenuza los partidos ofrecidos por DAZN con las mejores imágenes, intenta esclarecer las polémicas y da la palabra a los que han sido los protagonistas sobre el césped.
+· País: España</desc>
+	</programme>
+  <programme start="20261219163000 +0100" stop="20261219170000 +0100" channel="DAZN LaLiga HD">
+    <title>Trending - Lo mejor de la semana T26/27 · 14 - 18 diciembre</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Repaso semanal al latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
+· País: España</desc>
+	</programme>
+  <programme start="20261219170000 +0100" stop="20261219180000 +0100" channel="DAZN LaLiga HD">
+    <title>El Mundial de nuestras vidas</title>
     <desc>Deportes,Programa deportes | 2026 | TP | *6.0/10
-· Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
-· País: España
-· Presenta: Sara Giménez.</desc>
-	</programme>
-  <programme start="20261218231500 +0100" stop="20261219071500 +0100" channel="M+ Baloncesto">
-    <title>M+ Baloncesto</title>
-    <desc>Deportes,Baloncesto | TP | *6.0/10
-· M+ Baloncesto.</desc>
-	</programme>
-  <programme start="20261219071500 +0100" stop="20261219080000 +0100" channel="M+ Baloncesto">
-    <title>M+ Baloncesto</title>
-    <desc>Deportes,Baloncesto | TP | *6.0/10
-· M+ Baloncesto.</desc>
-	</programme>
-  <programme start="20261219080000 +0100" stop="20261219160000 +0100" channel="M+ Baloncesto">
-    <title>M+ Baloncesto</title>
-    <desc>Deportes,Baloncesto | TP | *6.0/10
-· M+ Baloncesto.</desc>
-	</programme>
-  <programme start="20261219160000 +0100" stop="20261219182500 +0100" channel="M+ Baloncesto">
-    <title>M+ Baloncesto</title>
-    <desc>Deportes,Baloncesto | TP | *6.0/10
-· M+ Baloncesto.</desc>
-	</programme>
-  <programme start="20261219182500 +0100" stop="20261219203000 +0100" channel="M+ Baloncesto">
-    <title>DIRECTO Jornada 13: Spar Girona - Innova TSN Leganés T26/27 · LF Endesa</title>
-    <desc>Deportes,Baloncesto | 2026 | TP
-· Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· DAZN afrontó en el verano del 2026 el reto más desafiante desde su fundación.
 · País: España</desc>
 	</programme>
-  <programme start="20261219203000 +0100" stop="20261219205500 +0100" channel="M+ Baloncesto">
-    <title>M+ Baloncesto</title>
-    <desc>Deportes,Baloncesto | TP | *6.0/10
-· M+ Baloncesto.</desc>
-	</programme>
-  <programme start="20261219205500 +0100" stop="20261219230000 +0100" channel="M+ Baloncesto">
-    <title>DIRECTO Jornada 13: Casademont Zaragoza - Baxi Ferrol T26/27 · LF Endesa</title>
-    <desc>Deportes,Baloncesto | 2026 | TP | *6.0/10
-· Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+  <programme start="20261219180000 +0100" stop="20261219181500 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Sabadell - Las Palmas</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
 · País: España</desc>
 	</programme>
-  <programme start="20261219230000 +0100" stop="20261220070000 +0100" channel="M+ Baloncesto">
-    <title>M+ Baloncesto</title>
-    <desc>Deportes,Baloncesto | TP | *6.0/10
-· M+ Baloncesto.</desc>
-	</programme>
-  <programme start="20261220070000 +0100" stop="20261220080000 +0100" channel="M+ Baloncesto">
-    <title>M+ Baloncesto</title>
-    <desc>Deportes,Baloncesto | TP | *6.0/10
-· M+ Baloncesto.</desc>
-	</programme>
-  <programme start="20261220080000 +0100" stop="20261220160000 +0100" channel="M+ Baloncesto">
-    <title>M+ Baloncesto</title>
-    <desc>Deportes,Baloncesto | TP | *6.0/10
-· M+ Baloncesto.</desc>
-	</programme>
-  <programme start="20261220160000 +0100" stop="20261220172500 +0100" channel="M+ Baloncesto">
-    <title>M+ Baloncesto</title>
-    <desc>Deportes,Baloncesto | TP | *6.0/10
-· M+ Baloncesto.</desc>
-	</programme>
-  <programme start="20261220172500 +0100" stop="20261220192500 +0100" channel="M+ Baloncesto">
-    <title>DIRECTO Jornada 13: Valencia Basket - Cadi la Seu T26/27 · LF Endesa</title>
-    <desc>Deportes,Baloncesto | 2026 | TP
-· Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
-· País: España</desc>
-	</programme>
-  <programme start="20261220192500 +0100" stop="20261221021500 +0100" channel="M+ Baloncesto">
-    <title>M+ Baloncesto</title>
-    <desc>Deportes,Baloncesto | TP | *6.0/10
-· M+ Baloncesto.</desc>
-	</programme>
-  <programme start="20261218201000 +0100" stop="20261218203000 +0100" channel="M+ Baloncesto 2">
-    <title>DIRECTO Jornada 18: Baskonia - París T26/27 · Previa Euroliga de baloncesto</title>
+  <programme start="20261219181500 +0100" stop="20261219194500 +0100" channel="DAZN LaLiga HD">
+    <title>La Dazoneta T2 · Programa 18</title>
     <desc>Deportes,Programa deportes | 2026 | TP
-· Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
-	</programme>
-  <programme start="20261218203000 +0100" stop="20261218223500 +0100" channel="M+ Baloncesto 2">
-    <title>Jornada 18: Baskonia - París T26/27 · Euroliga de baloncesto</title>
-    <desc>Deportes,Baloncesto | 2026 | TP
-· Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+· Un vistazo a la actualidad futbolística del fin de semana desde un tono desenfadado, cercano a los aficionados y donde el humor está muy presente.
 · País: España</desc>
+	</programme>
+  <programme start="20261219194500 +0100" stop="20261219200000 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes DAZN LaLiga EA Sports T26/27 · Jornada 17: Valencia - Espanyol</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Resumen con lo más destacado de cada uno de los partidos de Primera División.
+· País: España</desc>
+	</programme>
+  <programme start="20261219200000 +0100" stop="20261219201500 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Ceuta - Eibar</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
+· País: España</desc>
+	</programme>
+  <programme start="20261219201500 +0100" stop="20261219211500 +0100" channel="DAZN LaLiga HD">
+    <title>El último duelo</title>
+    <desc>Documentales,Deportes | 2026 | TP | *6.4/10
+· El Mundial de 2026 podría ser el último en el que coincidan Cristiano Ronaldo y Lionel Messi. Con este telón de fondo, este documental realiza un viaje al origen de la rivalidad que protagonizó el fútbol moderno y convirtió LaLiga en un fenómeno global.
+· País: España
+· Dirección: Adrià Vila Pujals, Ivan Fanlo Torrecilla.
+· Reparto: Mauricio Pochettino, Andoni Zubizarreta, Axel Torres Xirau, Joan Verdú, Jorge Valdano, Ricard Torquemada.</desc>
+	</programme>
+  <programme start="20261219211500 +0100" stop="20261219213000 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes DAZN LaLiga EA Sports T26/27 · Jornada 17: Osasuna - Villarreal</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Resumen con lo más destacado de cada uno de los partidos de Primera División.
+· País: España</desc>
+	</programme>
+  <programme start="20261219213000 +0100" stop="20261219214500 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Burgos - Girona</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
+· País: España</desc>
+	</programme>
+  <programme start="20261219214500 +0100" stop="20261219220000 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Real Sociedad B - Córdoba</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
+· País: España</desc>
+	</programme>
+  <programme start="20261219220000 +0100" stop="20261219223000 +0100" channel="DAZN LaLiga HD">
+    <title>Bordando la segunda estrella</title>
+    <desc>Deportes,Programa deportes | 2026 | TP | *6.2/10
+· La Selección ha hecho historia en Nueva York al alzar su segundo título Mundial.
+· País: España</desc>
+	</programme>
+  <programme start="20261219223000 +0100" stop="20261220000000 +0100" channel="DAZN LaLiga HD">
+    <title>Trending T26/27 · Programa 57</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
+· País: España</desc>
+	</programme>
+  <programme start="20261220000000 +0100" stop="20261220001500 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Almería - Valladolid</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
+· País: España</desc>
+	</programme>
+  <programme start="20261220001500 +0100" stop="20261220003000 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes DAZN LaLiga EA Sports T26/27 · Jornada 17: Barcelona - Real Sociedad</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Resumen con lo más destacado de cada uno de los partidos de Primera División.
+· País: España</desc>
+	</programme>
+  <programme start="20261220003000 +0100" stop="20261220010000 +0100" channel="DAZN LaLiga HD">
+    <title>Premier Corner by Guiness 0,0 T2026 · Pepe Reina</title>
+    <desc>Entretenimiento,Entrevista | 2026 | TP | *6.0/10
+· Programa de entrevistas a los futbolistas más destacados de la Premier League. Los deportistas analizan sus trayectorias profesionales y repasan los mejores momentos de laliga.
+· País: España</desc>
+	</programme>
+  <programme start="20261220010000 +0100" stop="20261220050000 +0100" channel="DAZN LaLiga HD">
+    <title>DAZN LaLiga</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261220050000 +0100" stop="20261220090000 +0100" channel="DAZN LaLiga HD">
+    <title>DAZN LaLiga</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261220090000 +0100" stop="20261220120000 +0100" channel="DAZN LaLiga HD">
+    <title>DAZN LaLiga</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261220120000 +0100" stop="20261220121500 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Sabadell - Las Palmas</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
+· País: España</desc>
+	</programme>
+  <programme start="20261220121500 +0100" stop="20261220123000 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Ceuta - Eibar</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
+· País: España</desc>
+	</programme>
+  <programme start="20261220123000 +0100" stop="20261220124500 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes DAZN LaLiga EA Sports T26/27 · Jornada 17: Valencia - Espanyol</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Resumen con lo más destacado de cada uno de los partidos de Primera División.
+· País: España</desc>
+	</programme>
+  <programme start="20261220124500 +0100" stop="20261220130000 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes DAZN LaLiga EA Sports T26/27 · Jornada 17: Osasuna - Villarreal</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Resumen con lo más destacado de cada uno de los partidos de Primera División.
+· País: España</desc>
+	</programme>
+  <programme start="20261220130000 +0100" stop="20261220131500 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes DAZN LaLiga EA Sports T26/27 · Jornada 17: Barcelona - Real Sociedad</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Resumen con lo más destacado de cada uno de los partidos de Primera División.
+· País: España</desc>
+	</programme>
+  <programme start="20261220131500 +0100" stop="20261220134500 +0100" channel="DAZN LaLiga HD">
+    <title>Trending - Lo mejor de la semana T26/27 · 14 - 18 diciembre</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Repaso semanal al latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
+· País: España</desc>
+	</programme>
+  <programme start="20261220134500 +0100" stop="20261220140000 +0100" channel="DAZN LaLiga HD">
+    <title>DIRECTO Rayo - Málaga T26/27 · DAZN Previa</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Toda la información previa a los partidos que va a emitir DAZN. Las noticias, las estadísticas, el análisis y los datos necesarios para disfrutar más de los encuentros.
+· País: España</desc>
+	</programme>
+  <programme start="20261220140000 +0100" stop="20261220160000 +0100" channel="DAZN LaLiga HD">
+    <title>DIRECTO Jornada 17: Rayo - Málaga T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *6.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261220160000 +0100" stop="20261220163000 +0100" channel="DAZN LaLiga HD">
+    <title>Rayo - Málaga T26/27 · DAZN Post</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Tras la disputa de los encuentros, es tiempo para el análisis. Este espacio desmenuza los partidos ofrecidos por DAZN con las mejores imágenes, intenta esclarecer las polémicas y da la palabra a los que han sido los protagonistas sobre el césped.
+· País: España</desc>
+	</programme>
+  <programme start="20261220163000 +0100" stop="20261220170000 +0100" channel="DAZN LaLiga HD">
+    <title>Premier Corner by Guiness 0,0: Pedrito T2026 · Pedro Rodríguez, la grandeza no entiende de escenarios</title>
+    <desc>Entretenimiento,Entrevista | 2026 | TP | *6.0/10
+· Pedrito, campeón del Mundo en 2010 y leyenda del FC Barcelona, repasa su carrera deportiva tras anunciar la retirada.
+· País: España</desc>
+	</programme>
+  <programme start="20261220170000 +0100" stop="20261220171500 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Burgos - Girona</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
+· País: España</desc>
+	</programme>
+  <programme start="20261220171500 +0100" stop="20261220173000 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Real Sociedad B - Córdoba</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
+· País: España</desc>
+	</programme>
+  <programme start="20261220173000 +0100" stop="20261220174500 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Almería - Valladolid</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
+· País: España</desc>
+	</programme>
+  <programme start="20261220174500 +0100" stop="20261220180000 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Albacete - Mallorca</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
+· País: España</desc>
+	</programme>
+  <programme start="20261220180000 +0100" stop="20261220181500 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes DAZN LaLiga EA Sports T26/27 · Jornada 17: Osasuna - Villarreal</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Resumen con lo más destacado de cada uno de los partidos de Primera División.
+· País: España</desc>
+	</programme>
+  <programme start="20261220181500 +0100" stop="20261220183000 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes DAZN LaLiga EA Sports T26/27 · Jornada 17: Barcelona - Real Sociedad</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Resumen con lo más destacado de cada uno de los partidos de Primera División.
+· País: España</desc>
+	</programme>
+  <programme start="20261220183000 +0100" stop="20261220193000 +0100" channel="DAZN LaLiga HD">
+    <title>Ganar. El reto de volver a reinar</title>
+    <desc>Documentales,Deportes | 2026 | TP | *6.6/10
+· José Mourinho vuelve al Real Madrid con un desafío que va mucho más allá de un regreso. El club quiere recuperar su lugar en la cima del fútbol europeo y Mourinho afronta también el reto de volver a ocupar el suyo.
+· País: España
+· Dirección: Ivan Fanlo Torrecilla.
+· Reparto: Jose Mourinho, Wesley Sneijder, Mario Balotelli, Ricard Torquemada, Rubén Jimenez.
+· Productora: Mediapro.</desc>
+	</programme>
+  <programme start="20261220193000 +0100" stop="20261220200000 +0100" channel="DAZN LaLiga HD">
+    <title>Trending - Lo mejor de la semana T26/27 · 14 - 18 diciembre</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Repaso semanal al latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
+· País: España</desc>
+	</programme>
+  <programme start="20261220200000 +0100" stop="20261220210000 +0100" channel="DAZN LaLiga HD">
+    <title>DIRECTO Deportivo - Real Madrid T26/27 · DAZN Previa</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Toda la información previa a los partidos que va a emitir DAZN. Las noticias, las estadísticas, el análisis y los datos necesarios para disfrutar más de los encuentros.
+· País: España</desc>
+	</programme>
+  <programme start="20261220210000 +0100" stop="20261220230000 +0100" channel="DAZN LaLiga HD">
+    <title>DIRECTO Jornada 17: Deportivo - Real Madrid T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *6.6/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261220230000 +0100" stop="20261221004500 +0100" channel="DAZN LaLiga HD">
+    <title>DIRECTO Programa 14 T26/27 · El Post de DAZN</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· La jornada de LALIGA no termina con el pitido final del último partido. El Post ofrece las mejores imágenes y análisis de los partidos de la jornada. Es el programa perfecto para enterarte de todo lo que ha sucedido en cada encuentro.
+· País: España</desc>
+	</programme>
+  <programme start="20261221004500 +0100" stop="20261221010000 +0100" channel="DAZN LaLiga HD">
+    <title>Resúmenes DAZN LaLiga EA Sports T26/27 · Jornada 17: Celta - Atlético de Madrid</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Resumen con lo más destacado de cada uno de los partidos de Primera División.
+· País: España</desc>
+	</programme>
+  <programme start="20261219000000 +0100" stop="20261219080000 +0100" channel="M+ LaLiga 2 HD">
+    <title>M+ LALIGA 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261219080000 +0100" stop="20261219150000 +0100" channel="M+ LaLiga 2 HD">
+    <title>M+ LALIGA 2</title>
+    <desc>Deportes,Fútbol | TP | *6.0/10
+· M+ LALIGA 2 -.</desc>
+	</programme>
+  <programme start="20261219150000 +0100" stop="20261219180000 +0100" channel="M+ LaLiga 2 HD">
+    <title>M+ LALIGA 2</title>
+    <desc>Deportes,Fútbol | TP | *6.0/10
+· M+ LALIGA 2 -.</desc>
+	</programme>
+  <programme start="20261219180000 +0100" stop="20261219182400 +0100" channel="M+ LaLiga 2 HD">
+    <title>DIRECTO CA Osasuna - Villarreal CF T26/27 · La Casa del Fútbol Previa</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Previa Liga Española. 1ª División.
+· País: España</desc>
+	</programme>
+  <programme start="20261219182400 +0100" stop="20261219203000 +0100" channel="M+ LaLiga 2 HD">
+    <title>DIRECTO Jornada 17: CA Osasuna - Villarreal CF T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *10.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261219203000 +0100" stop="20261219210000 +0100" channel="M+ LaLiga 2 HD">
+    <title>CA Osasuna - Villarreal CF T26/27 · La Casa del Fútbol Post</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Postpartido Liga.
+· País: España</desc>
+	</programme>
+  <programme start="20261219210000 +0100" stop="20261220040000 +0100" channel="M+ LaLiga 2 HD">
+    <title>M+ LALIGA 2</title>
+    <desc>Deportes,Fútbol | TP | *6.0/10
+· M+ LALIGA 2 -.</desc>
+	</programme>
+  <programme start="20261220040000 +0100" stop="20261220080000 +0100" channel="M+ LaLiga 2 HD">
+    <title>M+ LALIGA 2</title>
+    <desc>Deportes,Fútbol | TP | *6.0/10
+· M+ LALIGA 2 -.</desc>
+	</programme>
+  <programme start="20261220080000 +0100" stop="20261220150000 +0100" channel="M+ LaLiga 2 HD">
+    <title>M+ LALIGA 2</title>
+    <desc>Deportes,Fútbol | TP | *6.0/10
+· M+ LALIGA 2 -.</desc>
+	</programme>
+  <programme start="20261220150000 +0100" stop="20261220160900 +0100" channel="M+ LaLiga 2 HD">
+    <title>M+ LALIGA 2</title>
+    <desc>Deportes,Fútbol | TP | *6.0/10
+· M+ LALIGA 2 -.</desc>
+	</programme>
+  <programme start="20261220160900 +0100" stop="20261220181500 +0100" channel="M+ LaLiga 2 HD">
+    <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *6.2/10
+· Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
+· País: España</desc>
+	</programme>
+  <programme start="20261220181500 +0100" stop="20261220182400 +0100" channel="M+ LaLiga 2 HD">
+    <title>M+ LALIGA 2</title>
+    <desc>Deportes,Fútbol | TP | *6.0/10
+· M+ LALIGA 2 -.</desc>
+	</programme>
+  <programme start="20261220182400 +0100" stop="20261220203000 +0100" channel="M+ LaLiga 2 HD">
+    <title>DIRECTO Jornada 17: Deportivo Alavés - Elche CF T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261220203000 +0100" stop="20261221033000 +0100" channel="M+ LaLiga 2 HD">
+    <title>M+ LALIGA 2</title>
+    <desc>Deportes,Fútbol | TP | *6.0/10
+· M+ LALIGA 2 -.</desc>
+	</programme>
+  <programme start="20261218210000 +0100" stop="20261219010000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261219010000 +0100" stop="20261219050000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261219050000 +0100" stop="20261219090000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261219090000 +0100" stop="20261219130000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261219130000 +0100" stop="20261219170000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261219170000 +0100" stop="20261219210000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261219210000 +0100" stop="20261220010000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261220010000 +0100" stop="20261220050000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261220050000 +0100" stop="20261220090000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261220090000 +0100" stop="20261220130000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261220130000 +0100" stop="20261220174500 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261220174500 +0100" stop="20261220181500 +0100" channel="DAZN LaLiga 2 HD">
+    <title>Premier Corner by Guiness 0,0: Pedrito T2026 · Pedro Rodríguez, la grandeza no entiende de escenarios</title>
+    <desc>Entretenimiento,Entrevista | 2026 | TP | *6.0/10
+· Pedrito, campeón del Mundo en 2010 y leyenda del FC Barcelona, repasa su carrera deportiva tras anunciar la retirada.
+· País: España</desc>
+	</programme>
+  <programme start="20261220181500 +0100" stop="20261220183000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DIRECTO Getafe - Levante T26/27 · DAZN Previa</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Toda la información previa a los partidos que va a emitir DAZN. Las noticias, las estadísticas, el análisis y los datos necesarios para disfrutar más de los encuentros.
+· País: España</desc>
+	</programme>
+  <programme start="20261220183000 +0100" stop="20261220203000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DIRECTO Jornada 17: Getafe - Levante T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *6.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261220203000 +0100" stop="20261220210000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>Getafe - Levante T26/27 · DAZN Post</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Tras la disputa de los encuentros, es tiempo para el análisis. Este espacio desmenuza los partidos ofrecidos por DAZN con las mejores imágenes, intenta esclarecer las polémicas y da la palabra a los que han sido los protagonistas sobre el césped.
+· País: España</desc>
+	</programme>
+  <programme start="20261220210000 +0100" stop="20261220213000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>Trending - Lo mejor de la semana T26/27 · 14 - 18 diciembre</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Repaso semanal al latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
+· País: España</desc>
+	</programme>
+  <programme start="20261220213000 +0100" stop="20261221010000 +0100" channel="DAZN LaLiga 2 HD">
+    <title>DAZN LaLiga 2</title>
+    <desc>· Programa por determinar...</desc>
 	</programme>
   <programme start="20261218223500 +0100" stop="20261219063500 +0100" channel="M+ Baloncesto 2">
     <title>M+ Baloncesto 2</title>
@@ -1180,43 +1790,9 @@
     <title>M+ Baloncesto 2</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261218180000 +0100" stop="20261218203000 +0100" channel="M+ Golf HD">
-    <title>DIRECTO PNC Championship. Jornada 1 T2026 · PGA Tour Champions</title>
-    <desc>Deportes,Golf | 2026 | TP | *6.0/10
-· Último torneo del año donde disfrutaremos de las leyendas del golf jugando con sus familiares bajo la modalidad de juego scramble.</desc>
-	</programme>
-  <programme start="20261218203000 +0100" stop="20261218212100 +0100" channel="M+ Golf HD">
-    <title>PGA Tour Champions Learning Center T2026 · Season in review</title>
-    <desc>Deportes,Golf | 2026 | TP | *6.0/10
-· Fin de temporada del PGA Tour Champions, así que es el momento perfecto para hacer un repaso a lo que ha dado de sí este 2027 con un claro dominio de Stewart Cink.</desc>
-	</programme>
-  <programme start="20261218212100 +0100" stop="20261218215100 +0100" channel="M+ Golf HD">
-    <title>Locos por el golf T2026 E42</title>
-    <desc>Deportes,Programa deportes | 2026 | TP | *6.0/10
-· En el último programa de la temporada, nuestros especialistas hacen balance de un año muy exitoso y vibrante para el golf español.
-· País: España
-· Presenta: Lidia Blanco, Carlos Palomo.</desc>
-	</programme>
-  <programme start="20261218215100 +0100" stop="20261218225000 +0100" channel="M+ Golf HD">
-    <title>The 154th Open Championship T2026 · Película Oficial The Open 2026</title>
-    <desc>Deportes,Golf | 2026 | TP
-· Royal Birkdale acoge la edición 154 del Open en la que Ryan Fox acabará haciendo historia para su país a los 39 años.</desc>
-	</programme>
-  <programme start="20261218225000 +0100" stop="20261218232000 +0100" channel="M+ Golf HD">
-    <title>PGA Tour T2026 · Fitz 26</title>
-    <desc>Deportes,Golf | 2026 | TP
-· Los mejores jugadores del mundo afrontan una jornada más en el PGA TOUR rumbo a los playoffs de la FedEx Cup, donde espera un bonus de 10 millones de dólares para el profesional más regular de la temporada.</desc>
-	</programme>
-  <programme start="20261218232000 +0100" stop="20261218235000 +0100" channel="M+ Golf HD">
-    <title>Sueños de Golf T2026 · 108 hoyos al límite</title>
-    <desc>Deportes,Programa deportes | 2026 | TP
-· Es la maratón golfística más tensa: la Final de la Escuela de clasificación del DPWT. 108 hoyos sin margen de error con los que tuvieron que lidiar Larrazábal, Repetto, Ballester y Cantero.
-· País: España</desc>
-	</programme>
-  <programme start="20261218235000 +0100" stop="20261219005000 +0100" channel="M+ Golf HD">
-    <title>PGA Tour Season in Review</title>
-    <desc>Deportes,Golf | 2026 | TP | *7.0/10
-· Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
+  <programme start="20261221000000 +0100" stop="20261221120000 +0100" channel="M+ Baloncesto 2">
+    <title>M+ Baloncesto 2</title>
+    <desc>· Programa por determinar...</desc>
 	</programme>
   <programme start="20261219005000 +0100" stop="20261219014700 +0100" channel="M+ Golf HD">
     <title>The Legends Tour T2026 · Cambodia Tour Champ</title>
@@ -1280,28 +1856,28 @@
 · País: España
 · Presenta: Lidia Blanco, Carlos Palomo.</desc>
 	</programme>
-  <programme start="20261219140000 +0100" stop="20261219150000 +0100" channel="M+ Golf HD">
+  <programme start="20261219140000 +0100" stop="20261219145800 +0100" channel="M+ Golf HD">
     <title>The 154th Open Championship T2026 · Película Oficial The Open 2026</title>
     <desc>Deportes,Golf | 2026 | TP
 · Royal Birkdale acoge la edición 154 del Open en la que Ryan Fox acabará haciendo historia para su país a los 39 años.</desc>
 	</programme>
-  <programme start="20261219150000 +0100" stop="20261219152800 +0100" channel="M+ Golf HD">
+  <programme start="20261219145800 +0100" stop="20261219152700 +0100" channel="M+ Golf HD">
     <title>Sueños de Golf T2026 · El ascenso de Ereño</title>
     <desc>Deportes,Programa deportes | 2026 | TP | *6.0/10
 · Pablo Ereño es el nuevo miembro de la Armada Española. A sus 22 años, se incorpora al DP World Tour tras la final de Hotelplanner Tour. Un torneo en el que Joseba Torres fue otro de los grandes protagonistas.
 · País: España</desc>
 	</programme>
-  <programme start="20261219152800 +0100" stop="20261219162200 +0100" channel="M+ Golf HD">
+  <programme start="20261219152700 +0100" stop="20261219162000 +0100" channel="M+ Golf HD">
     <title>The Legends Tour T2026 · Cambodia Legends Champ</title>
     <desc>Deportes,Golf | 2026 | TP | *6.0/10
 · El Legends Tour se traslada hasta Camboya para los dos últimos torneos de la temporada. Repasamos lo que dio de sí el Cambodia Legends Championship con mucho en juego.</desc>
 	</programme>
-  <programme start="20261219162200 +0100" stop="20261219171700 +0100" channel="M+ Golf HD">
+  <programme start="20261219162000 +0100" stop="20261219171500 +0100" channel="M+ Golf HD">
     <title>PGA Tour T2026 · Presidents Cup. Película Oficial 2026</title>
     <desc>Deportes,Golf | 2026 | TP
 · Con Medinah como testigo de excepción, el equipo Internacional estuvo cerca de conseguir hacer historia. Pero el orgullo estadounidense salió a relucir en la última jornada.</desc>
 	</programme>
-  <programme start="20261219171700 +0100" stop="20261219174400 +0100" channel="M+ Golf HD">
+  <programme start="20261219171500 +0100" stop="20261219174400 +0100" channel="M+ Golf HD">
     <title>PGA Tour T2026 · Fitz 26</title>
     <desc>Deportes,Golf | 2026 | TP
 · Los mejores jugadores del mundo afrontan una jornada más en el PGA TOUR rumbo a los playoffs de la FedEx Cup, donde espera un bonus de 10 millones de dólares para el profesional más regular de la temporada.</desc>
@@ -1317,18 +1893,18 @@
     <desc>Deportes,Golf | 2026 | TP | *6.0/10
 · El segundo playoff de la FedEx Cup nos dejó uno de los finales más emocionantes de la temporada. Un mano a mano entre Darren Fichardt y Zach Johnson.</desc>
 	</programme>
-  <programme start="20261219190400 +0100" stop="20261219192900 +0100" channel="M+ Golf HD">
+  <programme start="20261219190400 +0100" stop="20261219192700 +0100" channel="M+ Golf HD">
     <title>Campus M+ Golf T2026 · Clase de Drive</title>
     <desc>Deportes,Golf | 2026 | TP | *6.6/10
 · ¿Tienes problemas con el drive? Tranquilo, en este episodio de Campus M+ Golf te damos las claves para manejar este palo. Postura, grip, material... Y con ejercicios prácticos para sacar el máximo provecho a tus salidas desde el tee.
 · País: España</desc>
 	</programme>
-  <programme start="20261219192900 +0100" stop="20261219203400 +0100" channel="M+ Golf HD">
+  <programme start="20261219192700 +0100" stop="20261219203000 +0100" channel="M+ Golf HD">
     <title>Película Oficial Masters de Augusta 2026 T2026 · Especiales:</title>
     <desc>Deportes,Golf | 2026 | TP
 · Especiales: Película Oficial Masters de Augusta 2026 -.</desc>
 	</programme>
-  <programme start="20261219203400 +0100" stop="20261219210000 +0100" channel="M+ Golf HD">
+  <programme start="20261219203000 +0100" stop="20261219210000 +0100" channel="M+ Golf HD">
     <title>Sueños de Golf T2026 · Ángel Ayora, construyendo una leyenda</title>
     <desc>Deportes,Programa deportes | 2026 | TP | *5.8/10
 · En poco más de dos años, Ángel Ayora ha pasado de la segunda división del DPWT a codearse con la élite del golf europeo. ¿Cuál es el secreto de este rápido crecimiento? El propio Ángel, Juan Ochoa y Juan Carlos Ferrero nos ayudan a descubrirlo.
@@ -1345,12 +1921,12 @@
 · Es la maratón golfística más tensa: la Final de la Escuela de clasificación del DPWT. 108 hoyos sin margen de error con los que tuvieron que lidiar Larrazábal, Repetto, Ballester y Cantero.
 · País: España</desc>
 	</programme>
-  <programme start="20261220002500 +0100" stop="20261220015500 +0100" channel="M+ Golf HD">
+  <programme start="20261220002500 +0100" stop="20261220015600 +0100" channel="M+ Golf HD">
     <title>PGA Tour T2026 · Q-School Finals. Jornada 3</title>
     <desc>Deportes,Golf | 2026 | TP
 · Última oportunidad para conseguir la tarjeta del Pga Tour. Los 5 mejores de la escuela tendrán contrato de trabajo asegurado la próxima temporada.</desc>
 	</programme>
-  <programme start="20261220015500 +0100" stop="20261220032000 +0100" channel="M+ Golf HD">
+  <programme start="20261220015600 +0100" stop="20261220032000 +0100" channel="M+ Golf HD">
     <title>PGA Tour T2026 · Q-School Finals. Jornada 4</title>
     <desc>Deportes,Golf | 2026 | TP
 · Última oportunidad para conseguir la tarjeta del Pga Tour. Los 5 mejores de la escuela tendrán contrato de trabajo asegurado la próxima temporada.</desc>
@@ -1401,23 +1977,23 @@
     <desc>Deportes,Golf | 2026 | TP | *7.0/10
 · Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
 	</programme>
-  <programme start="20261220115000 +0100" stop="20261220124500 +0100" channel="M+ Golf HD">
+  <programme start="20261220115000 +0100" stop="20261220124000 +0100" channel="M+ Golf HD">
     <title>The Legends Tour T2026 · Cambodia Tour Champ</title>
     <desc>Deportes,Golf | 2026 | TP | *6.0/10
 · El Staysure Tour Legends Tour cierra la temporada con el último torneo del año en Camboya. En este resumen conoceremos al ganador del la Órden de Mérito del 2026.</desc>
 	</programme>
-  <programme start="20261220124500 +0100" stop="20261220133500 +0100" channel="M+ Golf HD">
+  <programme start="20261220124000 +0100" stop="20261220133100 +0100" channel="M+ Golf HD">
     <title>PGA Tour Champions Learning Center T2026 · Season in review</title>
     <desc>Deportes,Golf | 2026 | TP | *6.0/10
 · Fin de temporada del PGA Tour Champions, así que es el momento perfecto para hacer un repaso a lo que ha dado de sí este 2027 con un claro dominio de Stewart Cink.</desc>
 	</programme>
-  <programme start="20261220133500 +0100" stop="20261220140500 +0100" channel="M+ Golf HD">
+  <programme start="20261220133100 +0100" stop="20261220140200 +0100" channel="M+ Golf HD">
     <title>Sueños de Golf T2026 · El ascenso de Ereño</title>
     <desc>Deportes,Programa deportes | 2026 | TP | *6.0/10
 · Pablo Ereño es el nuevo miembro de la Armada Española. A sus 22 años, se incorpora al DP World Tour tras la final de Hotelplanner Tour. Un torneo en el que Joseba Torres fue otro de los grandes protagonistas.
 · País: España</desc>
 	</programme>
-  <programme start="20261220140500 +0100" stop="20261220151000 +0100" channel="M+ Golf HD">
+  <programme start="20261220140200 +0100" stop="20261220151000 +0100" channel="M+ Golf HD">
     <title>Película Oficial Masters de Augusta 2026 T2026 · Especiales:</title>
     <desc>Deportes,Golf | 2026 | TP
 · Especiales: Película Oficial Masters de Augusta 2026 -.</desc>
@@ -1432,22 +2008,22 @@
     <desc>Deportes,Golf | 2026 | TP | *6.0/10
 · Los mejores jugadores senior ofrecen consejos para mejorar el juego, la mentalidad y la forma física en el campo de golf.</desc>
 	</programme>
-  <programme start="20261220164000 +0100" stop="20261220171000 +0100" channel="M+ Golf HD">
+  <programme start="20261220164000 +0100" stop="20261220171300 +0100" channel="M+ Golf HD">
     <title>Ruta 21 T2026 · Golf Santa Marina</title>
     <desc>Deportes,Golf | 2016 | TP | *6.0/10
 · El profesional de golf Javier Varela, visita en cada programa un campo de golf y hace un análisis pormenorizado del recorrido, las instalaciones conjuntas o la gastronomía.</desc>
 	</programme>
-  <programme start="20261220171000 +0100" stop="20261220174000 +0100" channel="M+ Golf HD">
+  <programme start="20261220171300 +0100" stop="20261220174300 +0100" channel="M+ Golf HD">
     <title>PGA Tour T2026 · Fitz 26</title>
     <desc>Deportes,Golf | 2026 | TP
 · Los mejores jugadores del mundo afrontan una jornada más en el PGA TOUR rumbo a los playoffs de la FedEx Cup, donde espera un bonus de 10 millones de dólares para el profesional más regular de la temporada.</desc>
 	</programme>
-  <programme start="20261220174000 +0100" stop="20261220183500 +0100" channel="M+ Golf HD">
+  <programme start="20261220174300 +0100" stop="20261220183700 +0100" channel="M+ Golf HD">
     <title>The Legends Tour T2026 · Cambodia Tour Champ</title>
     <desc>Deportes,Golf | 2026 | TP | *6.0/10
 · El Staysure Tour Legends Tour cierra la temporada con el último torneo del año en Camboya. En este resumen conoceremos al ganador del la Órden de Mérito del 2026.</desc>
 	</programme>
-  <programme start="20261220183500 +0100" stop="20261220193000 +0100" channel="M+ Golf HD">
+  <programme start="20261220183700 +0100" stop="20261220193000 +0100" channel="M+ Golf HD">
     <title>PGA Tour Season in Review</title>
     <desc>Deportes,Golf | 2026 | TP | *7.0/10
 · Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
@@ -1457,23 +2033,26 @@
     <desc>Deportes,Golf | 2026 | TP | *6.0/10
 · Último torneo del año donde disfrutaremos de las leyendas del golf jugando con sus familiares bajo la modalidad de juego scramble.</desc>
 	</programme>
-  <programme start="20261218193800 +0100" stop="20261218214100 +0100" channel="DAZN 1 HD">
-    <title>Premier League T26/27 · Jornada 15: Arsenal - Bournemouth</title>
-    <desc>Deportes,Fútbol | 2026 | TP
-· El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
-· País: Reino Unido</desc>
-	</programme>
-  <programme start="20261218214100 +0100" stop="20261218221200 +0100" channel="DAZN 1 HD">
-    <title>Edwin van der Sar, el guardián que definió una generación</title>
-    <desc>Deportes,Programa deportes | 2025 | TP | *6.2/10
-· Con elegancia, reflejos felinos y una mente táctica privilegiada, Edwin van der Sar redefinió el papel del portero moderno. Formado en la escuela del Ajax, conquistó Europa con su serenidad y liderazgo.
+  <programme start="20261220223000 +0100" stop="20261220225500 +0100" channel="M+ Golf HD">
+    <title>Sueños de Golf T2026 · 108 hoyos al límite</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Es la maratón golfística más tensa: la Final de la Escuela de clasificación del DPWT. 108 hoyos sin margen de error con los que tuvieron que lidiar Larrazábal, Repetto, Ballester y Cantero.
 · País: España</desc>
 	</programme>
-  <programme start="20261218221200 +0100" stop="20261219001700 +0100" channel="DAZN 1 HD">
-    <title>Premier League T26/27 · Jornada 15: Manchester City - Chelsea</title>
-    <desc>Deportes,Fútbol | 2026 | TP
-· El Chelsea de Xabi Alonso, tras dos victorias consecutivas, pone a prueba su recuperación ante un Manchester City que solo ha ganado uno de sus últimos siete partidos de Premier pero que es segundo en la tabla a cuatro puntos del Arsenal.
-· País: Reino Unido</desc>
+  <programme start="20261220225500 +0100" stop="20261220235000 +0100" channel="M+ Golf HD">
+    <title>PGA Tour Season in Review</title>
+    <desc>Deportes,Golf | 2026 | TP | *7.0/10
+· Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
+	</programme>
+  <programme start="20261220235000 +0100" stop="20261221002000 +0100" channel="M+ Golf HD">
+    <title>PGA Tour T2026 · Fitz 26</title>
+    <desc>Deportes,Golf | 2026 | TP
+· Los mejores jugadores del mundo afrontan una jornada más en el PGA TOUR rumbo a los playoffs de la FedEx Cup, donde espera un bonus de 10 millones de dólares para el profesional más regular de la temporada.</desc>
+	</programme>
+  <programme start="20261221002000 +0100" stop="20261221011100 +0100" channel="M+ Golf HD">
+    <title>The Legends Tour T2026 · Cambodia Tour Champ</title>
+    <desc>Deportes,Golf | 2026 | TP | *6.0/10
+· El Staysure Tour Legends Tour cierra la temporada con el último torneo del año en Camboya. En este resumen conoceremos al ganador del la Órden de Mérito del 2026.</desc>
 	</programme>
   <programme start="20261219001700 +0100" stop="20261219005900 +0100" channel="DAZN 1 HD">
     <title>The Post T1 E10</title>
@@ -1574,9 +2153,29 @@
     <desc>Documentales,Deportes | 2026 | TP
 · Máximo Quiles no solo es una de las mayores promesas del motociclismo mundial, sino que ya es toda una realidad. En su segunda temporada en Moto3 ha dominado con mano de hierro el campeonato.</desc>
 	</programme>
-  <programme start="20261218174500 +0100" stop="20261218214500 +0100" channel="DAZN 2 HD">
-    <title>Disfruta de DAZN en Movistar Plus</title>
-    <desc>· Programa por determinar...</desc>
+  <programme start="20261220202000 +0100" stop="20261220212000 +0100" channel="DAZN 1 HD">
+    <title>MotoGP - GP de Indonesia T2026 · Race Moto3</title>
+    <desc>Deportes,Motociclismo | 2026 | TP | *6.0/10
+· El GP de Indonesia se corre en el vibrante circuito callejero de Pertamina Mandalika, en la isla de Lombok. Un trazado ultrarrápido y técnico marcado por el calor extremo, la pasión de la afición local y una altísima exigencia física.
+· País: Indonesia</desc>
+	</programme>
+  <programme start="20261220212000 +0100" stop="20261220220000 +0100" channel="DAZN 1 HD">
+    <title>Código MotoGP T2026 · Indonesia</title>
+    <desc>Deportes,Programa deportes | 2026 | TP | *5.8/10
+· Código MotoGP es un programa en el que Natacha Alfageme descubre todos los secretos de los Grandes Premios de MotoGP desde un punto de vista diferente y con imágenes en exclusiva.
+· País: España
+· Presenta: Natacha Alfageme.</desc>
+	</programme>
+  <programme start="20261220220000 +0100" stop="20261220222500 +0100" channel="DAZN 1 HD">
+    <title>Dall'Igna, la mente detrás del éxito de Ducati</title>
+    <desc>Deportes,Programa deportes | 2026 | TP | *6.0/10
+· Pasión, compromiso, ambición y un impulso incansable por mejorar. Estos son los valores que definen a Gigi Dall'Igna. Durante años, Gigi ha demostrado que es único en su género.</desc>
+	</programme>
+  <programme start="20261220222500 +0100" stop="20261221015900 +0100" channel="DAZN 1 HD">
+    <title>DIRECTO Jornada 15: Las Vegas Raiders - Denver Broncos T26/27 · NFL</title>
+    <desc>Deportes,Fútbol americano | 2026 | TP
+· Los Raiders reciben a los Broncos en la decimoquinta semana de la temporada regular de la NFL.
+· País: Estados Unidos</desc>
 	</programme>
   <programme start="20261218214500 +0100" stop="20261219014500 +0100" channel="DAZN 2 HD">
     <title>Disfruta de DAZN en Movistar Plus</title>
@@ -1654,8 +2253,8 @@
 · La pasión, la estrategia, la fuerza y la inteligencia se combinan en el deporte que paraliza Estados Unidos.
 · País: Estados Unidos</desc>
 	</programme>
-  <programme start="20261218182600 +0100" stop="20261218222600 +0100" channel="DAZN Baloncesto">
-    <title>DAZN Baloncesto</title>
+  <programme start="20261220223000 +0100" stop="20261221020700 +0100" channel="DAZN 2 HD">
+    <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
   <programme start="20261218222600 +0100" stop="20261219022600 +0100" channel="DAZN Baloncesto">
@@ -1722,11 +2321,9 @@
 · La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
 	</programme>
-  <programme start="20261218195300 +0100" stop="20261218222600 +0100" channel="DAZN Baloncesto 2">
-    <title>DIRECTO Jornada 14: Obradoiro - Unicaja T26/27 · Liga U</title>
-    <desc>Deportes,Baloncesto | 2026 | TP
-· Tras el éxito de su año de debut, la segunda temporada de la Liga U pretende consolidarse.
-· País: España</desc>
+  <programme start="20261220214500 +0100" stop="20261221010000 +0100" channel="DAZN Baloncesto">
+    <title>DAZN Baloncesto</title>
+    <desc>· Programa por determinar...</desc>
 	</programme>
   <programme start="20261218222600 +0100" stop="20261219022600 +0100" channel="DAZN Baloncesto 2">
     <title>DAZN Baloncesto 2</title>
@@ -1794,8 +2391,8 @@
     <title>DAZN Baloncesto 2</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261218180000 +0100" stop="20261218220000 +0100" channel="DAZN Baloncesto 3">
-    <title>DAZN Baloncesto 3</title>
+  <programme start="20261220232400 +0100" stop="20261221010000 +0100" channel="DAZN Baloncesto 2">
+    <title>DAZN Baloncesto 2</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
   <programme start="20261218220000 +0100" stop="20261219020000 +0100" channel="DAZN Baloncesto 3">
@@ -1860,20 +2457,14 @@
     <title>DAZN Baloncesto 3</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261218200000 +0100" stop="20261218233000 +0100" channel="Eurosport 1 HD">
-    <title>Abierto de Escocia de snooker T26/27 · Cuartos de final</title>
-    <desc>Deportes,Snooker | 2026 | TP
-· El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
-· País: Reino Unido</desc>
-	</programme>
-  <programme start="20261218233000 +0100" stop="20261219003000 +0100" channel="Eurosport 1 HD">
-    <title>Grand Slam de salto ecuestre - Ginebra T2026 · Rolex Grand Prix</title>
-    <desc>Deportes,Hípica | 2026 | TP
-· El circuito de salto ecuestre más prestigioso del planeta hace parada en Ginebra.
-· País: Suiza</desc>
+  <programme start="20261220213000 +0100" stop="20261221010000 +0100" channel="DAZN Baloncesto 3">
+    <title>DIRECTO Diciembre: Houston Rockets @ Toronto Raptors T26/27 · NBA</title>
+    <desc>Deportes,Baloncesto | 2026 | TP
+· El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
+· País: Estados Unidos</desc>
 	</programme>
   <programme start="20261219003000 +0100" stop="20261219013000 +0100" channel="Eurosport 1 HD">
-    <title>Clasificación T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
+    <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Clasificación</title>
     <desc>Deportes,Saltos de esquí | 2026 | TP
 · El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
@@ -1915,7 +2506,7 @@
 · País: Austria</desc>
 	</programme>
   <programme start="20261219073000 +0100" stop="20261219082000 +0100" channel="Eurosport 1 HD">
-    <title>Clasificación T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
+    <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Clasificación</title>
     <desc>Deportes,Saltos de esquí | 2026 | TP
 · El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
@@ -1987,7 +2578,7 @@
 	</programme>
   <programme start="20261220013000 +0100" stop="20261220030000 +0100" channel="Eurosport 1 HD">
     <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <desc>Deportes,Saltos de esquí | 2026 | TP
+    <desc>Deportes,Saltos de esquí | 2026 | TP | *10.0/10
 · El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
 	</programme>
@@ -2011,7 +2602,7 @@
 	</programme>
   <programme start="20261220070000 +0100" stop="20261220083000 +0100" channel="Eurosport 1 HD">
     <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <desc>Deportes,Saltos de esquí | 2026 | TP
+    <desc>Deportes,Saltos de esquí | 2026 | TP | *10.0/10
 · El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
 	</programme>
@@ -2081,32 +2672,20 @@
 · El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
 	</programme>
-  <programme start="20261218185500 +0100" stop="20261218204500 +0100" channel="Eurosport 2">
-    <title>DIRECTO Jornada 14: Granollers - Torrelavega T26/27 · ASOBAL</title>
-    <desc>Deportes,Balonmano | 2026 | TP
-· La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.
-· País: España</desc>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="Eurosport 1 HD">
+    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <desc>Deportes,Esquí alpino | 2026 | TP
+· Una de las citas más exigentes del calendario técnico en la Copa del mundo.
+· País: Italia</desc>
 	</programme>
-  <programme start="20261218204500 +0100" stop="20261218213000 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 1</title>
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="Eurosport 1 HD">
+    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
     <desc>Deportes,Esquí alpino | 2026 | TP
 · Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
 	</programme>
-  <programme start="20261218213000 +0100" stop="20261218223000 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Supergigante</title>
-    <desc>Deportes,Esquí alpino | 2026 | TP
-· La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
-· País: Italia</desc>
-	</programme>
-  <programme start="20261218223000 +0100" stop="20261219000000 +0100" channel="Eurosport 2">
-    <title>Lo mejor de la UFC T2026 · 04/12/2026</title>
-    <desc>Deportes,Programa deportes | 2026 | TP | *5.4/10
-· El auge de las artes marciales mixtas viene de la mano del UFC, un campeonato que aglutina a la mayoría de las estrellas de este deporte. Este espacio repasa los mejores momentos de esta exigente competición.
-· País: España</desc>
-	</programme>
   <programme start="20261219000000 +0100" stop="20261219013000 +0100" channel="Eurosport 2">
-    <title>Jornada 14: Granollers - Torrelavega T26/27 · ASOBAL</title>
+    <title>ASOBAL T26/27 · Jornada 14: Granollers - Torrelavega</title>
     <desc>Deportes,Balonmano | 2026 | TP
 · La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.
 · País: España</desc>
@@ -2124,7 +2703,7 @@
 · País: Austria</desc>
 	</programme>
   <programme start="20261219040000 +0100" stop="20261219050000 +0100" channel="Eurosport 2">
-    <title>Clasificación T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
+    <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Clasificación</title>
     <desc>Deportes,Saltos de esquí | 2026 | TP
 · El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
@@ -2172,7 +2751,7 @@
 · País: Austria</desc>
 	</programme>
   <programme start="20261219121500 +0100" stop="20261219130000 +0100" channel="Eurosport 2">
-    <title>Clasificación T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
+    <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Clasificación</title>
     <desc>Deportes,Saltos de esquí | 2026 | TP
 · El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
@@ -2197,7 +2776,7 @@
 	</programme>
   <programme start="20261219155000 +0100" stop="20261219174500 +0100" channel="Eurosport 2">
     <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <desc>Deportes,Saltos de esquí | 2026 | TP
+    <desc>Deportes,Saltos de esquí | 2026 | TP | *10.0/10
 · El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
 	</programme>
@@ -2271,7 +2850,7 @@
 	</programme>
   <programme start="20261220090000 +0100" stop="20261220093500 +0100" channel="Eurosport 2">
     <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <desc>Deportes,Saltos de esquí | 2026 | TP
+    <desc>Deportes,Saltos de esquí | 2026 | TP | *10.0/10
 · El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
 	</programme>
@@ -2319,13 +2898,13 @@
 	</programme>
   <programme start="20261220150000 +0100" stop="20261220154500 +0100" channel="Eurosport 2">
     <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <desc>Deportes,Saltos de esquí | 2026 | TP
+    <desc>Deportes,Saltos de esquí | 2026 | TP | *10.0/10
 · El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
 	</programme>
   <programme start="20261220154500 +0100" stop="20261220180000 +0100" channel="Eurosport 2">
     <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <desc>Deportes,Saltos de esquí | 2026 | TP
+    <desc>Deportes,Saltos de esquí | 2026 | TP | *10.0/10
 · El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
 	</programme>
@@ -2353,37 +2932,39 @@
 · Del 18 al 20 de diciembre, Copper Mountain alberga una nueva parada de la Copa del mundo de esquí acrobático. La estación de Colorado es referencia mundial para la disciplina Halfpipe, con muros de casi siete metros de altura.
 · País: Estados Unidos</desc>
 	</programme>
-  <programme start="20261218193000 +0100" stop="20261218202500 +0100" channel="Teledeporte">
-    <title>Copa de España de Clubes de natación T2026 · Día 1 - Sesión vespertina</title>
-    <desc>Deportes,Natación | 2026 | TP
-· La competición nacional de natación por equipos más importante del país.
-· País: España</desc>
+  <programme start="20261220220000 +0100" stop="20261220230000 +0100" channel="Eurosport 2">
+    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <desc>Deportes,Esquí alpino | 2026 | TP
+· Una de las citas más exigentes del calendario técnico en la Copa del mundo.
+· País: Italia</desc>
 	</programme>
-  <programme start="20261218202500 +0100" stop="20261218220500 +0100" channel="Teledeporte">
-    <title>DIRECTO Semifinales: Noruega - Francia T2026 · Europeo de balonmano F</title>
-    <desc>Deportes,Balonmano | 2026 | TP
-· El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.
-· País: Noruega</desc>
+  <programme start="20261220230000 +0100" stop="20261221000000 +0100" channel="Eurosport 2">
+    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
+    <desc>Deportes,Saltos de esquí | 2026 | TP | *10.0/10
+· El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
+· País: Suiza</desc>
 	</programme>
-  <programme start="20261218220500 +0100" stop="20261218234500 +0100" channel="Teledeporte">
-    <title>Estudio Estadio Retro</title>
-    <desc>Deportes,Programa deportes | 2026 | TP | *5.8/10
-· "Estudio Estadio", uno de los programas más veteranos de Televisión Española, cuenta con un archivo audiovisual inmenso. Este espacio recupera alguna de sus emisiones antiguas.
-· País: España</desc>
+  <programme start="20261221000000 +0100" stop="20261221020000 +0100" channel="Eurosport 2">
+    <title>Final T26/27 · Abierto de Escocia de snooker</title>
+    <desc>Deportes,Otros deportes | 2026 | TP
+· El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
+· País: Reino Unido</desc>
 	</programme>
   <programme start="20261218234500 +0100" stop="20261219010000 +0100" channel="Teledeporte">
     <title>Conexión Vintage</title>
     <desc>Deportes,Programa deportes | 2026 | TP | *6.0/10
-· Una mirada al pasado con las mejores retransmisiones emitidas por la cadena en su historia. Baloncesto, boxeo, tenis, fútbol, motociclismo, balonmano, golf.</desc>
+· Una mirada al pasado con las mejores retransmisiones emitidas por la cadena en su historia. Baloncesto, boxeo, tenis, fútbol, motociclismo, balonmano, golf.
+· País: España
+· Presenta: Paco Grande.</desc>
 	</programme>
   <programme start="20261219010000 +0100" stop="20261219021500 +0100" channel="Teledeporte">
-    <title>Semifinales: Hungría - Alemania T2026 · Europeo de balonmano F</title>
+    <title>Europeo de balonmano F T2026 · Semifinales: Hungría - Alemania</title>
     <desc>Deportes,Balonmano | 2026 | TP
 · El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.
 · País: Hungría</desc>
 	</programme>
   <programme start="20261219021500 +0100" stop="20261219033000 +0100" channel="Teledeporte">
-    <title>Semifinales: Noruega - Francia T2026 · Europeo de balonmano F</title>
+    <title>Europeo de balonmano F T2026 · Semifinales: Noruega - Francia</title>
     <desc>Deportes,Balonmano | 2026 | TP
 · El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.
 · País: Noruega</desc>
@@ -2603,19 +3184,86 @@
 · La Copa de la Reina es la competición del KO del fútbol femenino.
 · País: España</desc>
 	</programme>
-  <programme start="20261218195400 +0100" stop="20261218220900 +0100" channel="M+ Vamos 2">
-    <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <desc>Deportes,Baloncesto | 2026 | TP | *7.4/10
-· El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
+  <programme start="20261220220000 +0100" stop="20261220230500 +0100" channel="Teledeporte">
+    <title>DIRECTO Domingo 20 diciembre T2026 · Estudio Estadio La Jornada</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· El emblemático espacio futbolístico de Televisión Española muestra los goles de la jornada con los resúmenes de los partidos.
 · País: España</desc>
 	</programme>
-  <programme start="20261218220900 +0100" stop="20261218232500 +0100" channel="M+ Vamos 2">
-    <title>Desirée Vila, ganas de vivir</title>
-    <desc>Documentales,Deportes | 2026 | +7 | *6.4/10
-· El Langui dirige "Desirée Vila. Ganas de vivir", un documental que narra la extraordinaria historia de Desirée Vila, una joven atleta paralímpica cuya vida cambió drásticamente tras perder una pierna por negligencia médica.
-· País: España
-· Dirección: Juan Manuel Montilla.
-· Reparto: Desirée Vila.</desc>
+  <programme start="20261220230500 +0100" stop="20261221000000 +0100" channel="Teledeporte">
+    <title>Domingo 20 diciembre T26/27 · Estudio estadio</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· El programa de referencia para los aficionados del fútbol ofrecerá todos los goles de la jornada, las mejores jugadas y las polémicas, así como el análisis más plural con periodistas y profesionales del mundo del fútbol.
+· País: España</desc>
+	</programme>
+  <programme start="20261221000000 +0100" stop="20261221012500 +0100" channel="Teledeporte">
+    <title>Domingo 20 diciembre T26/27 · Estudio Estadio Tiempo Extra</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Tras las jornadas de LaLiga, el espacio ofrece toda la información que deparen los partidos.
+· País: España</desc>
+	</programme>
+  <programme start="20261219000000 +0100" stop="20261219080000 +0100" channel="M+ LaLiga 3 HD">
+    <title>M+ LALIGA 3</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+  <programme start="20261219080000 +0100" stop="20261219160900 +0100" channel="M+ LaLiga 3 HD">
+    <title>M+ LALIGA 3</title>
+    <desc>Deportes,Fútbol | TP | *5.8/10
+· M+ LALIGA 3 -.</desc>
+	</programme>
+  <programme start="20261219160900 +0100" stop="20261219181500 +0100" channel="M+ LaLiga 3 HD">
+    <title>DIRECTO Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *10.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261219181500 +0100" stop="20261219205400 +0100" channel="M+ LaLiga 3 HD">
+    <title>M+ LALIGA 3</title>
+    <desc>Deportes,Fútbol | TP | *5.8/10
+· M+ LALIGA 3 -.</desc>
+	</programme>
+  <programme start="20261219205400 +0100" stop="20261219230000 +0100" channel="M+ LaLiga 3 HD">
+    <title>DIRECTO Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *10.0/10
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261219230000 +0100" stop="20261220060000 +0100" channel="M+ LaLiga 3 HD">
+    <title>M+ LALIGA 3</title>
+    <desc>Deportes,Fútbol | TP | *5.8/10
+· M+ LALIGA 3 -.</desc>
+	</programme>
+  <programme start="20261220060000 +0100" stop="20261220080000 +0100" channel="M+ LaLiga 3 HD">
+    <title>M+ LALIGA 3</title>
+    <desc>Deportes,Fútbol | TP | *5.8/10
+· M+ LALIGA 3 -.</desc>
+	</programme>
+  <programme start="20261220080000 +0100" stop="20261220160900 +0100" channel="M+ LaLiga 3 HD">
+    <title>M+ LALIGA 3</title>
+    <desc>Deportes,Fútbol | TP | *5.8/10
+· M+ LALIGA 3 -.</desc>
+	</programme>
+  <programme start="20261220160900 +0100" stop="20261220181500 +0100" channel="M+ LaLiga 3 HD">
+    <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP | *6.2/10
+· Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
+· País: España</desc>
+	</programme>
+  <programme start="20261220181500 +0100" stop="20261220182400 +0100" channel="M+ LaLiga 3 HD">
+    <title>M+ LALIGA 3</title>
+    <desc>Deportes,Fútbol | TP | *5.8/10
+· M+ LALIGA 3 -.</desc>
+	</programme>
+  <programme start="20261220182400 +0100" stop="20261220203000 +0100" channel="M+ LaLiga 3 HD">
+    <title>DIRECTO Jornada 17: Deportivo Alavés - Elche CF T26/27 · LALIGA EA SPORTS</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+	</programme>
+  <programme start="20261220203000 +0100" stop="20261221033000 +0100" channel="M+ LaLiga 3 HD">
+    <title>M+ LALIGA 3</title>
+    <desc>Deportes,Fútbol | TP | *5.8/10
+· M+ LALIGA 3 -.</desc>
 	</programme>
   <programme start="20261218232500 +0100" stop="20261219020400 +0100" channel="M+ Vamos 2">
     <title>Liga Argentina. Torneo Clausura T2026 · Final: Rosario Central - River Plate</title>
@@ -2663,7 +3311,7 @@
 	</programme>
   <programme start="20261219133000 +0100" stop="20261219152000 +0100" channel="M+ Vamos 2">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <desc>Deportes,Baloncesto | 2026 | TP | *7.4/10
+    <desc>Deportes,Baloncesto | 2026 | TP | *7.6/10
 · El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
 	</programme>
@@ -2770,25 +3418,17 @@
 · Las World Series of Fighting son una promotora de artes marciales mixtas.
 · País: Estados Unidos</desc>
 	</programme>
-  <programme start="20261218180600 +0100" stop="20261218203600 +0100" channel="M+ Vamos 3">
-    <title>Premier Padel Finals. Barcelona T2026 · Final Femenina: Josemaría/González - Calvo/Fernández</title>
-    <desc>Deportes,Pádel | 2026 | TP
-· Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.
+  <programme start="20261220224500 +0100" stop="20261220234500 +0100" channel="M+ Vamos 2">
+    <title>Informe Plus+. Moda y Deporte</title>
+    <desc>Deportes,Programa deportes | 2022 | TP | *6.4/10
+· Las medias de Di Stefano en el anuncio de Berkshire, el peinado de Cruyff o el pantalón pirata de Nadal son algunas de las historias que configuran este reportaje que hilvana, a partir del una lectura apócrifa del deporte español.
 · País: España</desc>
 	</programme>
-  <programme start="20261218203600 +0100" stop="20261218221000 +0100" channel="M+ Vamos 3">
-    <title>Derecho a boxear</title>
-    <desc>Documentales,Deportes | 2021 | +12 | *6.0/10
-· Dos boxeadoras desafiaron el sexismo y el racismo para luchar por su lugar en el ring.
-· País: Reino Unido
-· Dirección: Georgina Cammalleri.
-· Productora: RAW.</desc>
-	</programme>
-  <programme start="20261218221000 +0100" stop="20261219000000 +0100" channel="M+ Vamos 3">
-    <title>Euroliga femenina T26/27 · Jornada 7: Basket Zaragoza - Estrella Roja Belgrado</title>
-    <desc>Deportes,Baloncesto | 2026 | TP
-· Los mejores equipos del continente luchan por el título de la Euroliga Femenina, la máxima competición europea de clubes.
-· País: España</desc>
+  <programme start="20261220234500 +0100" stop="20261221013500 +0100" channel="M+ Vamos 2">
+    <title>Semifinales: Al Nasser - Al Kholood T2026 · Supercopa de Arabia Saudí</title>
+    <desc>Deportes,Fútbol | 2026 | TP
+· Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
+· País: Arabia Saudí</desc>
 	</programme>
   <programme start="20261219000000 +0100" stop="20261219010000 +0100" channel="M+ Vamos 3">
     <title>OXER Hípica T2026 · Highlights Liga RFHE. Resumen de temporada Liga Nacional</title>
@@ -2894,7 +3534,7 @@
 · País: España</desc>
 	</programme>
   <programme start="20261220092000 +0100" stop="20261220111000 +0100" channel="M+ Vamos 3">
-    <title>Jornada 18: Baskonia - París T26/27 · Euroliga de baloncesto</title>
+    <title>Euroliga de baloncesto T26/27 · Jornada 18: Baskonia - París</title>
     <desc>Deportes,Baloncesto | 2026 | TP
 · Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
@@ -2945,13 +3585,49 @@
 	</programme>
   <programme start="20261220184000 +0100" stop="20261220203000 +0100" channel="M+ Vamos 3">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <desc>Deportes,Baloncesto | 2026 | TP | *7.4/10
+    <desc>Deportes,Baloncesto | 2026 | TP | *7.6/10
 · El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
 	</programme>
-  <programme start="20261218180000 +0100" stop="20261218220000 +0100" channel="DAZN 3 HD">
-    <title>Disfruta de DAZN en Movistar Plus</title>
-    <desc>· Programa por determinar...</desc>
+  <programme start="20261220203000 +0100" stop="20261220210000 +0100" channel="M+ Vamos 3">
+    <title>T26/27 E13 · Eurofighters</title>
+    <desc>Deportes,Programa deportes | 2026 | TP | *6.0/10
+· Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
+· País: España
+· Presenta: Sara Giménez.</desc>
+	</programme>
+  <programme start="20261220210000 +0100" stop="20261220220000 +0100" channel="M+ Vamos 3">
+    <title>Carreras de Caballos- Turf T2026 · 13/12/2026 Hipódromo de Dos Hermanas</title>
+    <desc>Deportes,Programa deportes | 2026 | TP
+· Las carreras de caballos son un espectáculo extendido por todo el mundo y generan multitud de apuestas. Monturas y jinetes se exprimen al máximo para llegar a la meta en el menor tiempo posible.</desc>
+	</programme>
+  <programme start="20261220220000 +0100" stop="20261220232000 +0100" channel="M+ Vamos 3">
+    <title>Hermanos y Enemigos (Petrovic y Divac)</title>
+    <desc>Documentales,Deportes | 2010 | TP | *7.6/10
+· Vlade Divac, de origen serbio, y Drazen Petrovic, croata, fueron grandes amigos mientras jugaron juntos en la selección de Yugoslavia, pero dejaron de hablarse cuando se vieron en bandos distintos durante la guerra civil que asoló su país.
+· País: Estados Unidos
+· Dirección: Michael Tolajian.
+· Guion: Michael Tolajian.
+· Música: Joel Goodman.
+· Productora: NBA Entertainment.</desc>
+	</programme>
+  <programme start="20261220232000 +0100" stop="20261220235000 +0100" channel="M+ Vamos 3">
+    <title>Informe Robinson T6 · Mujeres de acero</title>
+    <desc>Deportes,Programa deportes | 2019 | TP | *6.2/10
+· Marta, Sara, Alejandra y Desirée son cuatro mujeres unidas por la adversidad. Pudieron perder la vida, pero decidieron luchar y han hecho historia en el atletismo español, formando el primer relevo femenino compuesto por deportistas amputadas.
+· País: España
+· Presenta: Michael Robinson.</desc>
+	</programme>
+  <programme start="20261220235000 +0100" stop="20261221005000 +0100" channel="M+ Vamos 3">
+    <title>OXER Hípica T2026 · Highlights Liga RFHE. Resumen de temporada Liga Nacional</title>
+    <desc>Deportes,Hípica | 2026 | TP
+· Competición hípica del máximo nivel. Los mejores Concursos de Salto Internacionales y la Liga Nacional de Salto de la Real Federación Hípico Española.
+· País: España</desc>
+	</programme>
+  <programme start="20261221005000 +0100" stop="20261221014500 +0100" channel="M+ Vamos 3">
+    <title>M+ Vamos 3</title>
+    <desc>Deportes,Deporte | *6.0/10
+· Vamos 3 tiene el objetivo de impulsar el deporte femenino y de hacer más accesibles las historias de nuestras deportistas.</desc>
 	</programme>
   <programme start="20261218220000 +0100" stop="20261219040000 +0100" channel="DAZN 3 HD">
     <title>Disfruta de DAZN en Movistar Plus</title>
@@ -2969,15 +3645,11 @@
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261219155000 +0100" stop="20261219170000 +0100" channel="DAZN 3 HD">
+  <programme start="20261219155000 +0100" stop="20261219180000 +0100" channel="DAZN 3 HD">
     <title>DIRECTO Jornada 16: Bournemouth - Coventry City T26/27 · Premier League</title>
     <desc>Deportes,Fútbol | 2026 | TP
 · El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
-	</programme>
-  <programme start="20261219170000 +0100" stop="20261219180000 +0100" channel="DAZN 3 HD">
-    <title>Disfruta de DAZN en Movistar Plus</title>
-    <desc>· Programa por determinar...</desc>
 	</programme>
   <programme start="20261219180000 +0100" stop="20261219210000 +0100" channel="DAZN 3 HD">
     <title>Disfruta de DAZN en Movistar Plus</title>
@@ -2987,43 +3659,43 @@
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261219220000 +0100" stop="20261220020000 +0100" channel="DAZN 3 HD">
+  <programme start="20261219220000 +0100" stop="20261220015300 +0100" channel="DAZN 3 HD">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261220020000 +0100" stop="20261220060000 +0100" channel="DAZN 3 HD">
+  <programme start="20261220015300 +0100" stop="20261220055300 +0100" channel="DAZN 3 HD">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261220060000 +0100" stop="20261220100000 +0100" channel="DAZN 3 HD">
+  <programme start="20261220055300 +0100" stop="20261220095300 +0100" channel="DAZN 3 HD">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261220100000 +0100" stop="20261220140000 +0100" channel="DAZN 3 HD">
+  <programme start="20261220095300 +0100" stop="20261220135300 +0100" channel="DAZN 3 HD">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261220140000 +0100" stop="20261220145000 +0100" channel="DAZN 3 HD">
+  <programme start="20261220135300 +0100" stop="20261220145000 +0100" channel="DAZN 3 HD">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261220145000 +0100" stop="20261220180000 +0100" channel="DAZN 3 HD">
+  <programme start="20261220145000 +0100" stop="20261220165300 +0100" channel="DAZN 3 HD">
     <title>DIRECTO Jornada 16: Sunderland - Crystal Palace T26/27 · Premier League</title>
     <desc>Deportes,Fútbol | 2026 | TP
 · El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
 	</programme>
-  <programme start="20261220180000 +0100" stop="20261220190000 +0100" channel="DAZN 3 HD">
+  <programme start="20261220165300 +0100" stop="20261220185600 +0100" channel="DAZN 3 HD">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261220190000 +0100" stop="20261220223000 +0100" channel="DAZN 3 HD">
+  <programme start="20261220185600 +0100" stop="20261220222700 +0100" channel="DAZN 3 HD">
     <title>DIRECTO Jornada 15: Houston Texans - Jacksonville Jaguars T26/27 · NFL</title>
     <desc>Deportes,Fútbol americano | 2026 | TP
 · Los Texans reciben a los Jaguars en la decimoquinta semana de la temporada regular de la NFL.
 · País: Estados Unidos</desc>
 	</programme>
-  <programme start="20261218180000 +0100" stop="20261218220000 +0100" channel="DAZN 4 HD">
+  <programme start="20261220222700 +0100" stop="20261221020000 +0100" channel="DAZN 3 HD">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
@@ -3081,27 +3753,9 @@
 · Tony Yoka busca relanzar su carrera ante la experiencia y el poder de Jarrell Miller.
 · País: Reino Unido</desc>
 	</programme>
-  <programme start="20261218185836 +0000" stop="20261218195127 +0000" channel="DE | Rally TV">
-    <title>WRC Greatest Drivers - Carlos Sainz</title>
-    <desc>Sports</desc>
-	</programme>
-  <programme start="20261218195127 +0000" stop="20261218204343 +0000" channel="DE | Rally TV">
-    <title>Greatest moments – Kenya</title>
-    <desc>Sports
-· Safari Rally Kenya was due to return for the first time in 17 years, but has had to be postponed. Take a look back at some great moments from the event's history of dramatic rally driving.</desc>
-	</programme>
-  <programme start="20261218204343 +0000" stop="20261218213558 +0000" channel="DE | Rally TV">
-    <title>WRC Greatest Drivers - Tommi Mäkinen</title>
-    <desc>Sports</desc>
-	</programme>
-  <programme start="20261218213558 +0000" stop="20261218222811 +0000" channel="DE | Rally TV">
-    <title>Greatest moments – Portugal</title>
-    <desc>Sports
-· The 2020 Rally de Portugal has had to be postponed, so instead join us as we take a look back at some of the most spectacular stories from the event's rich history.</desc>
-	</programme>
-  <programme start="20261218222811 +0000" stop="20261218232026 +0000" channel="DE | Rally TV">
-    <title>The French Revolution: Sébastien Loeb &amp; Sébastien Ogier</title>
-    <desc>Sports</desc>
+  <programme start="20261220220000 +0100" stop="20261221020000 +0100" channel="DAZN 4 HD">
+    <title>Disfruta de DAZN en Movistar Plus</title>
+    <desc>· Programa por determinar...</desc>
 	</programme>
   <programme start="20261218232026 +0000" stop="20261219001242 +0000" channel="DE | Rally TV">
     <title>Greatest moments – Argentina</title>
@@ -3396,5 +4050,40 @@
     <title>Episode 3: Vanishing Point - More Than Machine S2</title>
     <desc>Sports
 · Toyota dominates early rallies, Hyundai fights for glory, and Neuville seeks redemption. Ogier's part-time run heats up the battle. Can the Manufacturers' Championship finally shift? EP3 now streaming!</desc>
+	</programme>
+  <programme start="20261220192143 +0000" stop="20261220200105 +0000" channel="DE | Rally TV">
+    <title>Episode 4: Resilience - More Than Machine S2</title>
+    <desc>Sports
+· With the new kid on the block Martins Sesks showing impressive pace, Adrien and Gregoire begin to feel the pressure as this rising star pushes them to the limits. In this episode of More than Machine, the talented 24-year-old and his teammates at M-Sport take on some of the most challenging stages of the season – Poland and Latvia.</desc>
+	</programme>
+  <programme start="20261220200105 +0000" stop="20261220204529 +0000" channel="DE | Rally TV">
+    <title>Episode 5: Cause and Effect - More Than Machine S2</title>
+    <desc>Sports
+· As M-Sport races towards the end of the season in Finland and Greece, tensions start to turn to securing drivers for next year. In episode five of More Than Machine, Adrien Fourmaux considers what it will take to be a world champion—and with which team.</desc>
+	</programme>
+  <programme start="20261220204529 +0000" stop="20261220212453 +0000" channel="DE | Rally TV">
+    <title>Episode 3: No More Excuses - More Than Machine S3</title>
+    <desc>Sports
+· With access to both sides of the cockpit, the episode explores how a driver and co-driver support one another when things go wrong, while Wheatley works to get Hyundai’s season back on course.</desc>
+	</programme>
+  <programme start="20261220212453 +0000" stop="20261220220520 +0000" channel="DE | Rally TV">
+    <title>Episode 6: Let the Games Begin - More Than Machine S2</title>
+    <desc>Sports
+· With sights set on 2025, the M-Sport team tests their potential drivers for the upcoming season, determined to find their next leading contender. In episode six of More than Machine, step behind the scenes to see how M-Sport's young drivers strive to prove themselves at the crunch point of the season.</desc>
+	</programme>
+  <programme start="20261220220520 +0000" stop="20261220225058 +0000" channel="DE | Rally TV">
+    <title>Episode 7: Fortune Favours the Brave - More Than Machine S2</title>
+    <desc>Sports
+· With everything on the line, bold risks and fearless moves will give you the crown. The moment where legends are forged and history is made. Don’t miss the epic conclusion of More Than Machine S2!</desc>
+	</programme>
+  <programme start="20261220225058 +0000" stop="20261220232820 +0000" channel="DE | Rally TV">
+    <title>Episode 1: The Fog of War - More Than Machine S3</title>
+    <desc>Sports
+· Oliver Solberg arrives at Rallye Monte-Carlo ready to take on the established names, including the driver he has always looked up to: nine-time world champion Sébastien Ogier.</desc>
+	</programme>
+  <programme start="20261220232820 +0000" stop="20261221000328 +0000" channel="DE | Rally TV">
+    <title>Episode 2: Mind Games - More Than Machine S3</title>
+    <desc>Sports
+· Adrien Fourmaux is searching for a breakthrough. As Hyundai works to recover from a difficult start, his own ambitions must be weighed against the team’s need for points.</desc>
 	</programme>
 </tv>
