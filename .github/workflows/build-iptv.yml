@@ -23,7 +23,7 @@ jobs:
         env:
           EPG_SRC: https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml
           PLAYLIST_SRC: ${{ secrets.PLAYLIST_SRC }}
-          EPG_HOURS: "72"
+          EPG_HOURS: "24"
         run: |
           php scripts/build.php
 
