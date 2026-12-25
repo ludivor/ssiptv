@@ -2,7 +2,7 @@ name: build-iptv
 
 on:
   schedule:
-    - cron: "37 */2 * * *"  # UTC
+    - cron: "37 */6 * * *"  # UTC
   workflow_dispatch:
 
 permissions:
@@ -23,7 +23,7 @@ jobs:
         env:
           EPG_SRC: https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml
           PLAYLIST_SRC: ${{ secrets.PLAYLIST_SRC }}
-          EPG_HOURS: "48"
+          EPG_HOURS: "72"
         run: |
           php scripts/build.php
 
